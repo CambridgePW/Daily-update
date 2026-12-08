@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-08T03:21:01.087754+00:00",
+  "generated_at_utc": "2026-12-08T03:22:49.094627+00:00",
   "regime": "MIXED / CAUTIOUS",
   "score": 0.0,
   "coverage": 5,
@@ -94,24 +94,24 @@
     {
       "name": "Gold futures USD/oz",
       "date": "2026-12-08",
-      "value": 3804.1001,
+      "value": 3806.7,
       "previous": 3784.800048828125,
       "status": "ok",
       "source": "https://query1.finance.yahoo.com/v8/finance/chart/GC%3DF?range=1y&interval=1d",
       "unit": "index/market price",
       "trends": {
         "3m": {
-          "value": -14.3,
+          "value": -14.24,
           "unit": "%",
           "base_date": "2026-09-08"
         },
         "6m": {
-          "value": -11.25,
+          "value": -11.19,
           "unit": "%",
           "base_date": "2026-06-09"
         },
         "12m": {
-          "value": -9.81,
+          "value": -9.74,
           "unit": "%",
           "base_date": "2025-12-08"
         }
@@ -155,17 +155,17 @@
       "unit": "index/market price",
       "trends": {
         "3m": {
-          "value": -9.06,
+          "value": -9.07,
           "unit": "%",
           "base_date": "2026-09-08"
         },
         "6m": {
-          "value": -6.5,
+          "value": -6.52,
           "unit": "%",
           "base_date": "2026-06-09"
         },
         "12m": {
-          "value": -1.04,
+          "value": -1.05,
           "unit": "%",
           "base_date": "2025-12-08"
         }
@@ -175,7 +175,7 @@
     {
       "name": "US Dollar Index (DXY)",
       "date": "2026-12-08",
-      "value": 104.723,
+      "value": 104.725,
       "previous": 104.63999938964844,
       "status": "ok",
       "source": "https://query1.finance.yahoo.com/v8/finance/chart/DX-Y.NYB?range=1y&interval=1d",
@@ -192,7 +192,7 @@
           "base_date": "2026-06-09"
         },
         "12m": {
-          "value": 5.68,
+          "value": 5.69,
           "unit": "%",
           "base_date": "2025-12-08"
         }
@@ -401,24 +401,24 @@
     {
       "name": "Brent crude futures",
       "date": "2026-12-08",
-      "value": 89.57,
+      "value": 89.6,
       "previous": 89.88999938964844,
       "status": "ok",
       "source": "https://query1.finance.yahoo.com/v8/finance/chart/BZ%3DF?range=1y&interval=1d",
       "unit": "index/market price",
       "trends": {
         "3m": {
-          "value": -8.53,
+          "value": -8.5,
           "unit": "%",
           "base_date": "2026-09-08"
         },
         "6m": {
-          "value": -2.06,
+          "value": -2.02,
           "unit": "%",
           "base_date": "2026-06-09"
         },
         "12m": {
-          "value": 43.33,
+          "value": 43.38,
           "unit": "%",
           "base_date": "2025-12-08"
         }
@@ -760,24 +760,24 @@
     {
       "name": "Australian equities ETF (VAS)",
       "date": "2026-12-08",
-      "value": 113.21,
+      "value": 113.23,
       "previous": 113.30000305175781,
       "status": "ok",
       "source": "https://query1.finance.yahoo.com/v8/finance/chart/VAS.AX?range=1y&interval=1d",
       "unit": "index/market price",
       "trends": {
         "3m": {
-          "value": 1.53,
+          "value": 1.55,
           "unit": "%",
           "base_date": "2026-09-08"
         },
         "6m": {
-          "value": 5.7,
+          "value": 5.72,
           "unit": "%",
           "base_date": "2026-06-09"
         },
         "12m": {
-          "value": 5.85,
+          "value": 5.87,
           "unit": "%",
           "base_date": "2025-12-08"
         }
@@ -1035,20 +1035,20 @@
       "style": "Defensive",
       "status": "ok",
       "date": "2026-12-08",
-      "price": 200.72,
+      "price": 200.8,
       "trends": {
         "3m": {
-          "value": 14.83,
+          "value": 14.87,
           "unit": "%",
           "base_date": "2026-09-08"
         },
         "6m": {
-          "value": 101.79,
+          "value": 101.87,
           "unit": "%",
           "base_date": "2026-06-09"
         },
         "12m": {
-          "value": 10.39,
+          "value": 10.44,
           "unit": "%",
           "base_date": "2025-12-08"
         }
@@ -1061,20 +1061,20 @@
       "style": "Defensive",
       "status": "ok",
       "date": "2026-12-08",
-      "price": 22.62,
+      "price": 22.615,
       "trends": {
         "3m": {
-          "value": 15.7,
+          "value": 15.68,
           "unit": "%",
           "base_date": "2026-09-08"
         },
         "6m": {
-          "value": 14.53,
+          "value": 14.51,
           "unit": "%",
           "base_date": "2026-06-09"
         },
         "12m": {
-          "value": -2.54,
+          "value": -2.56,
           "unit": "%",
           "base_date": "2025-12-08"
         }
@@ -1087,20 +1087,20 @@
       "style": "Defensive",
       "status": "ok",
       "date": "2026-12-08",
-      "price": 41.22,
+      "price": 41.23,
       "trends": {
         "3m": {
-          "value": 5.34,
+          "value": 5.37,
           "unit": "%",
           "base_date": "2026-09-08"
         },
         "6m": {
-          "value": 12.99,
+          "value": 13.02,
           "unit": "%",
           "base_date": "2026-06-09"
         },
         "12m": {
-          "value": 40.59,
+          "value": 40.62,
           "unit": "%",
           "base_date": "2025-12-08"
         }
@@ -1113,20 +1113,20 @@
       "style": "Defensive",
       "status": "ok",
       "date": "2026-12-08",
-      "price": 21.995,
+      "price": 22.0,
       "trends": {
         "3m": {
-          "value": -5.84,
+          "value": -5.82,
           "unit": "%",
           "base_date": "2026-09-08"
         },
         "6m": {
-          "value": -2.72,
+          "value": -2.7,
           "unit": "%",
           "base_date": "2026-06-09"
         },
         "12m": {
-          "value": 0.94,
+          "value": 0.96,
           "unit": "%",
           "base_date": "2025-12-08"
         }
@@ -1191,20 +1191,20 @@
       "style": "Cyclical",
       "status": "ok",
       "date": "2026-12-08",
-      "price": 58.12,
+      "price": 58.18,
       "trends": {
         "3m": {
-          "value": -7.08,
+          "value": -6.99,
           "unit": "%",
           "base_date": "2026-09-08"
         },
         "6m": {
-          "value": -3.26,
+          "value": -3.16,
           "unit": "%",
           "base_date": "2026-06-09"
         },
         "12m": {
-          "value": 31.2,
+          "value": 31.33,
           "unit": "%",
           "base_date": "2025-12-08"
         }
@@ -1217,20 +1217,20 @@
       "style": "Cyclical",
       "status": "ok",
       "date": "2026-12-08",
-      "price": 150.465,
+      "price": 150.5,
       "trends": {
         "3m": {
-          "value": -14.51,
+          "value": -14.49,
           "unit": "%",
           "base_date": "2026-09-08"
         },
         "6m": {
-          "value": -16.98,
+          "value": -16.96,
           "unit": "%",
           "base_date": "2026-06-09"
         },
         "12m": {
-          "value": 9.8,
+          "value": 9.83,
           "unit": "%",
           "base_date": "2025-12-08"
         }
@@ -1243,20 +1243,20 @@
       "style": "Cyclical",
       "status": "ok",
       "date": "2026-12-08",
-      "price": 75.685,
+      "price": 75.73,
       "trends": {
         "3m": {
-          "value": 0.62,
+          "value": 0.68,
           "unit": "%",
           "base_date": "2026-09-08"
         },
         "6m": {
-          "value": -5.38,
+          "value": -5.33,
           "unit": "%",
           "base_date": "2026-06-09"
         },
         "12m": {
-          "value": -5.99,
+          "value": -5.94,
           "unit": "%",
           "base_date": "2025-12-08"
         }
@@ -1269,20 +1269,20 @@
       "style": "Cyclical",
       "status": "ok",
       "date": "2026-12-08",
-      "price": 29.215,
+      "price": 29.22,
       "trends": {
         "3m": {
-          "value": 31.84,
+          "value": 31.86,
           "unit": "%",
           "base_date": "2026-09-08"
         },
         "6m": {
-          "value": 27.74,
+          "value": 27.77,
           "unit": "%",
           "base_date": "2026-06-09"
         },
         "12m": {
-          "value": 51.77,
+          "value": 51.79,
           "unit": "%",
           "base_date": "2025-12-08"
         }
@@ -1295,20 +1295,20 @@
       "style": "Growth",
       "status": "ok",
       "date": "2026-12-08",
-      "price": 27.505,
+      "price": 27.515,
       "trends": {
         "3m": {
-          "value": 1.49,
+          "value": 1.53,
           "unit": "%",
           "base_date": "2026-09-08"
         },
         "6m": {
-          "value": -11.84,
+          "value": -11.81,
           "unit": "%",
           "base_date": "2026-06-09"
         },
         "12m": {
-          "value": -6.06,
+          "value": -6.03,
           "unit": "%",
           "base_date": "2025-12-08"
         }
@@ -1321,20 +1321,20 @@
       "style": "Growth",
       "status": "ok",
       "date": "2026-12-08",
-      "price": 17.375,
+      "price": 17.38,
       "trends": {
         "3m": {
-          "value": -13.12,
+          "value": -13.1,
           "unit": "%",
           "base_date": "2026-09-08"
         },
         "6m": {
-          "value": -19.89,
+          "value": -19.87,
           "unit": "%",
           "base_date": "2026-06-09"
         },
         "12m": {
-          "value": -35.53,
+          "value": -35.51,
           "unit": "%",
           "base_date": "2025-12-08"
         }
@@ -1347,20 +1347,20 @@
       "style": "Growth",
       "status": "ok",
       "date": "2026-12-08",
-      "price": 13.29,
+      "price": 13.28,
       "trends": {
         "3m": {
-          "value": -19.45,
+          "value": -19.52,
           "unit": "%",
           "base_date": "2026-09-08"
         },
         "6m": {
-          "value": -0.75,
+          "value": -0.82,
           "unit": "%",
           "base_date": "2026-06-09"
         },
         "12m": {
-          "value": -7.19,
+          "value": -7.26,
           "unit": "%",
           "base_date": "2025-12-08"
         }
@@ -1373,20 +1373,20 @@
       "style": "Growth",
       "status": "ok",
       "date": "2026-12-08",
-      "price": 77.17,
+      "price": 77.42,
       "trends": {
         "3m": {
-          "value": 3.93,
+          "value": 4.27,
           "unit": "%",
           "base_date": "2026-09-08"
         },
         "6m": {
-          "value": -1.59,
+          "value": -1.28,
           "unit": "%",
           "base_date": "2026-06-09"
         },
         "12m": {
-          "value": -34.21,
+          "value": -33.99,
           "unit": "%",
           "base_date": "2025-12-08"
         }
@@ -1399,20 +1399,20 @@
       "style": "Cyclical",
       "status": "ok",
       "date": "2026-12-08",
-      "price": 7.0,
+      "price": 6.995,
       "trends": {
         "3m": {
-          "value": 6.06,
+          "value": 5.98,
           "unit": "%",
           "base_date": "2026-09-08"
         },
         "6m": {
-          "value": 45.83,
+          "value": 45.73,
           "unit": "%",
           "base_date": "2026-06-09"
         },
         "12m": {
-          "value": 34.1,
+          "value": 34.0,
           "unit": "%",
           "base_date": "2025-12-08"
         }
