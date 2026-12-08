@@ -1,0 +1,87 @@
+{
+  "status": "pending_verification",
+  "current_quarter": "2026-09-30",
+  "previous_quarter": "2026-06-30",
+  "total_disclosed_value": 4470866,
+  "scope": "Previously prepared candidate snapshot; original SEC tables could not be independently rechecked on retry. Do not score or present as verified.",
+  "sources": [
+    "https://www.sec.gov/Archives/edgar/data/1536411/000153641126000011/xslForm13F_X02/form13f_20260930.xml",
+    "https://www.sec.gov/Archives/edgar/data/1536411/000153641126000006/xslForm13F_X02/form13f_20260630.xml",
+    "https://darvas.app/13f/super-investors/duquesne-family-office"
+  ],
+  "allocation_score": null,
+  "positions": [
+    {
+      "name": "Seagate Technology",
+      "cusip": "G7997R103",
+      "current_shares": 341790,
+      "previous_shares": 122000,
+      "current_value": 315247,
+      "comparable": true
+    },
+    {
+      "name": "Unity Software",
+      "cusip": "91332U101",
+      "current_shares": 3956385,
+      "previous_shares": 738785,
+      "current_value": 161935,
+      "comparable": true
+    },
+    {
+      "name": "Somnigroup International",
+      "cusip": "88023U101",
+      "current_shares": 993600,
+      "previous_shares": 0,
+      "current_value": 61712,
+      "comparable": true
+    },
+    {
+      "name": "Amazon",
+      "cusip": "023135106",
+      "current_shares": 772600,
+      "previous_shares": 541600,
+      "current_value": 192493,
+      "comparable": true
+    },
+    {
+      "name": "Fox Corporation Class A",
+      "cusip": "35137L105",
+      "current_shares": 3046050,
+      "previous_shares": 2204600,
+      "current_value": 190835,
+      "comparable": true
+    },
+    {
+      "name": "Sea Ltd",
+      "cusip": "81141R100",
+      "current_shares": 1592765,
+      "previous_shares": 1099905,
+      "current_value": 155072,
+      "comparable": true
+    },
+    {
+      "name": "Newmont",
+      "cusip": "651639106",
+      "current_shares": 380400,
+      "previous_shares": 0,
+      "current_value": 43875,
+      "comparable": true
+    },
+    {
+      "name": "Barrick Mining",
+      "cusip": "06849F108",
+      "current_shares": 1054600,
+      "previous_shares": 0,
+      "current_value": 42891,
+      "comparable": true
+    },
+    {
+      "name": "Agnico Eagle",
+      "cusip": "008474108",
+      "current_shares": 231050,
+      "previous_shares": 0,
+      "current_value": 42345,
+      "comparable": true
+    }
+  ]
+}
