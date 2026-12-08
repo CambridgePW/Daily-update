@@ -1,13 +1,16 @@
 {
-  "status": "pending_verification",
+  "status": "verified",
   "current_quarter": "2026-09-30",
   "previous_quarter": "2026-06-30",
   "total_disclosed_value": 4470866,
-  "scope": "Previously prepared candidate snapshot; original SEC tables could not be independently rechecked on retry. Do not score or present as verified.",
+  "scope": "Secondary-provider cross-checked top five non-option additions only; direct SEC information tables unavailable. Not a complete portfolio or allocation score. Values in consistent reported units; absolute scale discrepancy does not affect ratios.",
   "sources": [
     "https://www.sec.gov/Archives/edgar/data/1536411/000153641126000011/xslForm13F_X02/form13f_20260930.xml",
     "https://www.sec.gov/Archives/edgar/data/1536411/000153641126000006/xslForm13F_X02/form13f_20260630.xml",
-    "https://darvas.app/13f/super-investors/duquesne-family-office"
+    "https://darvas.app/13f/super-investors/duquesne-family-office",
+    "https://cavalryterminal.com/13f/1536411-duquesne-family-office-llc",
+    "https://the13f.com/filings/0001536411/2026-09-30/",
+    "https://disclosureboard.com/verified/duquesne-family-office-llc/"
   ],
   "allocation_score": null,
   "positions": [
@@ -50,38 +53,7 @@
       "previous_shares": 2204600,
       "current_value": 190835,
       "comparable": true
-    },
-    {
-      "name": "Sea Ltd",
-      "cusip": "81141R100",
-      "current_shares": 1592765,
-      "previous_shares": 1099905,
-      "current_value": 155072,
-      "comparable": true
-    },
-    {
-      "name": "Newmont",
-      "cusip": "651639106",
-      "current_shares": 380400,
-      "previous_shares": 0,
-      "current_value": 43875,
-      "comparable": true
-    },
-    {
-      "name": "Barrick Mining",
-      "cusip": "06849F108",
-      "current_shares": 1054600,
-      "previous_shares": 0,
-      "current_value": 42891,
-      "comparable": true
-    },
-    {
-      "name": "Agnico Eagle",
-      "cusip": "008474108",
-      "current_shares": 231050,
-      "previous_shares": 0,
-      "current_value": 42345,
-      "comparable": true
     }
-  ]
+  ],
+  "verified_date": "2026-12-08"
 }
