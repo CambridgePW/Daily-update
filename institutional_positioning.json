@@ -20,7 +20,8 @@
       "current_shares": 341790,
       "previous_shares": 122000,
       "current_value": 315247,
-      "comparable": true
+      "comparable": true,
+      "industry": "Data storage hardware"
     },
     {
       "name": "Unity Software",
@@ -28,7 +29,8 @@
       "current_shares": 3956385,
       "previous_shares": 738785,
       "current_value": 161935,
-      "comparable": true
+      "comparable": true,
+      "industry": "Gaming / 3D software"
     },
     {
       "name": "Somnigroup International",
@@ -36,7 +38,8 @@
       "current_shares": 993600,
       "previous_shares": 0,
       "current_value": 61712,
-      "comparable": true
+      "comparable": true,
+      "industry": "Bedding and mattresses"
     },
     {
       "name": "Amazon",
@@ -44,7 +47,8 @@
       "current_shares": 772600,
       "previous_shares": 541600,
       "current_value": 192493,
-      "comparable": true
+      "comparable": true,
+      "industry": "E-commerce / cloud computing"
     },
     {
       "name": "Fox Corporation Class A",
@@ -52,8 +56,28 @@
       "current_shares": 3046050,
       "previous_shares": 2204600,
       "current_value": 190835,
-      "comparable": true
+      "comparable": true,
+      "industry": "Broadcasting and media"
     }
   ],
-  "verified_date": "2026-12-08"
+  "verified_date": "2026-12-08",
+  "gold_exposure": {
+    "miners": [
+      {
+        "name": "Newmont",
+        "value": 43875
+      },
+      {
+        "name": "Barrick Mining",
+        "value": 42891
+      },
+      {
+        "name": "Agnico Eagle",
+        "value": 42345
+      }
+    ],
+    "bullion_weight": null,
+    "note": "Three identified mining holdings; physical bullion and other undisclosed exposure cannot be determined from 13F. Not a complete fund exposure measure.",
+    "source": "https://darvas.app/13f/super-investors/duquesne-family-office"
+  }
 }
