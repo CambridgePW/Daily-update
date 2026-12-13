@@ -1,34 +1,34 @@
 {
-  "generated_from": "2026-12-10T21:50:59.827860+00:00",
+  "generated_from": "2026-12-13T21:34:22.502896+00:00",
   "start": "2016-01-31",
-  "end": "2026-12-10",
+  "end": "2026-12-13",
   "method": "Four strategies including independent bullion (0-15%) and miner (0-15%) signals, combined maximum 25%. Bullion uses GLD 3/6/12-month momentum plus controlled correction; miners use GDX 3/6/12-month momentum and GDX/GLD relative strength plus controlled correction. These rules are research hypotheses, not optimised or approved. Point-in-time monthly signal at month-end, returns NEXT month. SPY/GLD/GDX adjusted-price USD proxies; growth allocation from seven market signals. Gold overlay 60% bullion GLD / 40% miners GDX funded from equities. Contrarian adds 5 percentage points for controlled three-month correction while 6- and 12-month bullion and 12-month miners trends remain positive. Does NOT include real yields, DXY, Australian currency, bond/cash returns, costs, tax or portfolio-level distributions. Not the live four-factor model; do not treat as validated investable returns.",
   "results": {
     "no_gold": {
       "months": 131,
-      "cumulative_pct": 155.13,
-      "annualised_pct": 8.96,
-      "volatility_pct": 8.9,
+      "cumulative_pct": 155.45,
+      "annualised_pct": 8.97,
+      "volatility_pct": 8.89,
       "max_drawdown_pct": -16.59
     },
     "momentum_only": {
       "months": 131,
-      "cumulative_pct": 148.52,
-      "annualised_pct": 8.7,
+      "cumulative_pct": 148.83,
+      "annualised_pct": 8.71,
       "volatility_pct": 8.56,
       "max_drawdown_pct": -16.24
     },
     "momentum_contrarian": {
       "months": 131,
-      "cumulative_pct": 148.97,
-      "annualised_pct": 8.71,
+      "cumulative_pct": 149.28,
+      "annualised_pct": 8.73,
       "volatility_pct": 8.61,
       "max_drawdown_pct": -16.24
     },
     "separate_sleeves": {
       "months": 131,
-      "cumulative_pct": 134.13,
-      "annualised_pct": 8.1,
+      "cumulative_pct": 134.43,
+      "annualised_pct": 8.12,
       "volatility_pct": 8.61,
       "max_drawdown_pct": -16.11
     }
@@ -37,149 +37,149 @@
     "3m": {
       "no_gold": {
         "months": 3,
-        "cumulative_pct": -4.3,
-        "annualised_pct": -16.14,
-        "volatility_pct": 2.75,
-        "max_drawdown_pct": -4.3
+        "cumulative_pct": -4.18,
+        "annualised_pct": -15.72,
+        "volatility_pct": 2.61,
+        "max_drawdown_pct": -4.18
       },
       "momentum_only": {
         "months": 3,
-        "cumulative_pct": -5.88,
-        "annualised_pct": -21.51,
-        "volatility_pct": 0.46,
-        "max_drawdown_pct": -5.88
+        "cumulative_pct": -5.76,
+        "annualised_pct": -21.12,
+        "volatility_pct": 0.51,
+        "max_drawdown_pct": -5.76
       },
       "momentum_contrarian": {
         "months": 3,
-        "cumulative_pct": -5.88,
-        "annualised_pct": -21.51,
-        "volatility_pct": 0.46,
-        "max_drawdown_pct": -5.88
+        "cumulative_pct": -5.76,
+        "annualised_pct": -21.12,
+        "volatility_pct": 0.51,
+        "max_drawdown_pct": -5.76
       },
       "separate_sleeves": {
         "months": 3,
-        "cumulative_pct": -5.88,
-        "annualised_pct": -21.53,
-        "volatility_pct": 2.81,
-        "max_drawdown_pct": -5.88
+        "cumulative_pct": -5.76,
+        "annualised_pct": -21.14,
+        "volatility_pct": 2.82,
+        "max_drawdown_pct": -5.76
       }
     },
     "6m": {
       "no_gold": {
         "months": 6,
-        "cumulative_pct": -2.71,
-        "annualised_pct": -5.35,
-        "volatility_pct": 4.89,
-        "max_drawdown_pct": -4.52
+        "cumulative_pct": -2.59,
+        "annualised_pct": -5.11,
+        "volatility_pct": 4.8,
+        "max_drawdown_pct": -4.41
       },
       "momentum_only": {
         "months": 6,
-        "cumulative_pct": -3.97,
-        "annualised_pct": -7.77,
-        "volatility_pct": 7.58,
-        "max_drawdown_pct": -7.23
+        "cumulative_pct": -3.85,
+        "annualised_pct": -7.54,
+        "volatility_pct": 7.53,
+        "max_drawdown_pct": -7.12
       },
       "momentum_contrarian": {
         "months": 6,
-        "cumulative_pct": -3.97,
-        "annualised_pct": -7.77,
-        "volatility_pct": 7.58,
-        "max_drawdown_pct": -7.23
+        "cumulative_pct": -3.85,
+        "annualised_pct": -7.54,
+        "volatility_pct": 7.53,
+        "max_drawdown_pct": -7.12
       },
       "separate_sleeves": {
         "months": 6,
-        "cumulative_pct": -5.77,
-        "annualised_pct": -11.2,
-        "volatility_pct": 6.43,
-        "max_drawdown_pct": -7.89
+        "cumulative_pct": -5.65,
+        "annualised_pct": -10.98,
+        "volatility_pct": 6.38,
+        "max_drawdown_pct": -7.77
       }
     },
     "12m": {
       "no_gold": {
         "months": 12,
-        "cumulative_pct": 4.23,
-        "annualised_pct": 4.23,
-        "volatility_pct": 9.96,
-        "max_drawdown_pct": -4.52
+        "cumulative_pct": 4.36,
+        "annualised_pct": 4.36,
+        "volatility_pct": 9.93,
+        "max_drawdown_pct": -4.41
       },
       "momentum_only": {
         "months": 12,
-        "cumulative_pct": 0.58,
-        "annualised_pct": 0.58,
-        "volatility_pct": 10.88,
-        "max_drawdown_pct": -7.23
+        "cumulative_pct": 0.7,
+        "annualised_pct": 0.7,
+        "volatility_pct": 10.85,
+        "max_drawdown_pct": -7.12
       },
       "momentum_contrarian": {
         "months": 12,
-        "cumulative_pct": -0.33,
-        "annualised_pct": -0.33,
-        "volatility_pct": 10.98,
-        "max_drawdown_pct": -7.23
+        "cumulative_pct": -0.21,
+        "annualised_pct": -0.21,
+        "volatility_pct": 10.96,
+        "max_drawdown_pct": -7.12
       },
       "separate_sleeves": {
         "months": 12,
-        "cumulative_pct": -2.48,
-        "annualised_pct": -2.48,
-        "volatility_pct": 11.11,
-        "max_drawdown_pct": -8.83
+        "cumulative_pct": -2.36,
+        "annualised_pct": -2.36,
+        "volatility_pct": 11.09,
+        "max_drawdown_pct": -8.72
       }
     },
     "36m": {
       "no_gold": {
         "months": 36,
-        "cumulative_pct": 35.42,
-        "annualised_pct": 10.64,
-        "volatility_pct": 7.74,
-        "max_drawdown_pct": -4.52
+        "cumulative_pct": 35.59,
+        "annualised_pct": 10.68,
+        "volatility_pct": 7.73,
+        "max_drawdown_pct": -4.41
       },
       "momentum_only": {
         "months": 36,
-        "cumulative_pct": 43.67,
-        "annualised_pct": 12.84,
-        "volatility_pct": 7.83,
-        "max_drawdown_pct": -7.23
+        "cumulative_pct": 43.85,
+        "annualised_pct": 12.89,
+        "volatility_pct": 7.81,
+        "max_drawdown_pct": -7.12
       },
       "momentum_contrarian": {
         "months": 36,
-        "cumulative_pct": 43.65,
-        "annualised_pct": 12.83,
-        "volatility_pct": 8.01,
-        "max_drawdown_pct": -7.23
+        "cumulative_pct": 43.83,
+        "annualised_pct": 12.88,
+        "volatility_pct": 7.99,
+        "max_drawdown_pct": -7.12
       },
       "separate_sleeves": {
         "months": 36,
-        "cumulative_pct": 42.02,
-        "annualised_pct": 12.4,
-        "volatility_pct": 8.21,
-        "max_drawdown_pct": -8.83
+        "cumulative_pct": 42.19,
+        "annualised_pct": 12.45,
+        "volatility_pct": 8.2,
+        "max_drawdown_pct": -8.72
       }
     },
     "60m": {
       "no_gold": {
         "months": 60,
-        "cumulative_pct": 36.87,
-        "annualised_pct": 6.48,
-        "volatility_pct": 9.89,
+        "cumulative_pct": 37.04,
+        "annualised_pct": 6.5,
+        "volatility_pct": 9.88,
         "max_drawdown_pct": -16.59
       },
       "momentum_only": {
         "months": 60,
-        "cumulative_pct": 41.83,
-        "annualised_pct": 7.24,
-        "volatility_pct": 9.73,
+        "cumulative_pct": 42.01,
+        "annualised_pct": 7.27,
+        "volatility_pct": 9.72,
         "max_drawdown_pct": -16.24
       },
       "momentum_contrarian": {
         "months": 60,
-        "cumulative_pct": 41.56,
-        "annualised_pct": 7.2,
+        "cumulative_pct": 41.74,
+        "annualised_pct": 7.23,
         "volatility_pct": 9.82,
         "max_drawdown_pct": -16.24
       },
       "separate_sleeves": {
         "months": 60,
-        "cumulative_pct": 39.25,
-        "annualised_pct": 6.85,
+        "cumulative_pct": 39.42,
+        "annualised_pct": 6.87,
         "volatility_pct": 9.94,
         "max_drawdown_pct": -16.11
       }
@@ -187,37 +187,37 @@
     "120m": {
       "no_gold": {
         "months": 120,
-        "cumulative_pct": 132.57,
-        "annualised_pct": 8.81,
+        "cumulative_pct": 132.86,
+        "annualised_pct": 8.82,
         "volatility_pct": 9.21,
         "max_drawdown_pct": -16.59
       },
       "momentum_only": {
         "months": 120,
-        "cumulative_pct": 126.16,
-        "annualised_pct": 8.5,
+        "cumulative_pct": 126.44,
+        "annualised_pct": 8.52,
         "volatility_pct": 8.77,
         "max_drawdown_pct": -16.24
       },
       "momentum_contrarian": {
         "months": 120,
-        "cumulative_pct": 125.36,
-        "annualised_pct": 8.46,
+        "cumulative_pct": 125.64,
+        "annualised_pct": 8.48,
         "volatility_pct": 8.8,
         "max_drawdown_pct": -16.24
       },
       "separate_sleeves": {
         "months": 120,
-        "cumulative_pct": 108.37,
-        "annualised_pct": 7.62,
-        "volatility_pct": 8.73,
+        "cumulative_pct": 108.63,
+        "annualised_pct": 7.63,
+        "volatility_pct": 8.72,
         "max_drawdown_pct": -16.11
       }
     }
   },
   "latest_dynamic_allocation": {
     "date": "2026-11-30",
-    "next_date": "2026-12-10",
+    "next_date": "2026-12-13",
     "growth_pct": 50,
     "momentum_gold_pct": 0,
     "contrarian_gold_pct": 0,
@@ -2838,7 +2838,7 @@
     },
     {
       "date": "2026-11-30",
-      "next_date": "2026-12-10",
+      "next_date": "2026-12-13",
       "growth_pct": 50,
       "momentum_gold_pct": 0,
       "contrarian_gold_pct": 0,
