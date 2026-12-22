@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-20T23:47:45.938261+00:00",
+  "generated_at_utc": "2026-12-22T02:21:01.685781+00:00",
   "method": "Retrospective rule-based illustration: 7 equally weighted monthly market tests, each positive test adds 10 percentage points to a 30% growth floor (range 30\u2013100%). Uses only market prices observable at each month end, and 91-day lookbacks. No trading costs, tax, dividends, or rebalancing friction. Not the historical CPW recommendation or an independently validated backtest.",
   "source": "Yahoo Finance adjusted close history (dividends/splits adjusted where provided)",
   "points": [
@@ -161,7 +161,7 @@
       "defensive": 60,
       "positive": 1,
       "tests": 7,
-      "spy": 159.681,
+      "spy": 159.6811,
       "gld": 106.86,
       "gdx": 12.3541,
       "signals": {
@@ -294,7 +294,7 @@
       "defensive": 0,
       "positive": 7,
       "tests": 7,
-      "spy": 173.8455,
+      "spy": 173.8454,
       "gld": 123.65,
       "gdx": 23.4237,
       "signals": {
@@ -313,7 +313,7 @@
       "defensive": 10,
       "positive": 6,
       "tests": 7,
-      "spy": 176.8029,
+      "spy": 176.8028,
       "gld": 116.06,
       "gdx": 20.4765,
       "signals": {
@@ -351,7 +351,7 @@
       "defensive": 40,
       "positive": 3,
       "tests": 7,
-      "spy": 183.8881,
+      "spy": 183.888,
       "gld": 128.98,
       "gdx": 27.7403,
       "signals": {
@@ -408,7 +408,7 @@
       "defensive": 40,
       "positive": 3,
       "tests": 7,
-      "spy": 180.9268,
+      "spy": 180.9269,
       "gld": 121.94,
       "gdx": 22.2358,
       "signals": {
@@ -617,7 +617,7 @@
       "defensive": 20,
       "positive": 5,
       "tests": 7,
-      "spy": 218.1793,
+      "spy": 218.1794,
       "gld": 121.58,
       "gdx": 20.8813,
       "signals": {
@@ -636,7 +636,7 @@
       "defensive": 10,
       "positive": 6,
       "tests": 7,
-      "spy": 223.3205,
+      "spy": 223.3206,
       "gld": 120.67,
       "gdx": 20.4448,
       "signals": {
@@ -693,7 +693,7 @@
       "defensive": 20,
       "positive": 5,
       "tests": 7,
-      "spy": 246.066,
+      "spy": 246.0658,
       "gld": 127.65,
       "gdx": 21.774,
       "signals": {
@@ -752,7 +752,7 @@
       "tests": 7,
       "spy": 231.8112,
       "gld": 124.59,
-      "gdx": 20.4264,
+      "gdx": 20.4263,
       "signals": {
         "Broad US market trend": false,
         "Market breadth": true,
@@ -788,7 +788,7 @@
       "defensive": 20,
       "positive": 5,
       "tests": 7,
-      "spy": 238.8117,
+      "spy": 238.8118,
       "gld": 118.65,
       "gdx": 20.4539,
       "signals": {
@@ -845,7 +845,7 @@
       "defensive": 30,
       "positive": 4,
       "tests": 7,
-      "spy": 257.0837,
+      "spy": 257.0836,
       "gld": 112.76,
       "gdx": 16.9792,
       "signals": {
@@ -940,7 +940,7 @@
       "defensive": 10,
       "positive": 6,
       "tests": 7,
-      "spy": 247.8758,
+      "spy": 247.8757,
       "gld": 123.99,
       "gdx": 20.4976,
       "signals": {
@@ -1054,7 +1054,7 @@
       "defensive": 50,
       "positive": 2,
       "tests": 7,
-      "spy": 262.5403,
+      "spy": 262.5402,
       "gld": 143.75,
       "gdx": 27.5206,
       "signals": {
@@ -1092,7 +1092,7 @@
       "defensive": 50,
       "positive": 2,
       "tests": 7,
-      "spy": 273.565,
+      "spy": 273.5649,
       "gld": 142.43,
       "gdx": 25.9445,
       "signals": {
@@ -1130,7 +1130,7 @@
       "defensive": 10,
       "positive": 6,
       "tests": 7,
-      "spy": 291.7038,
+      "spy": 291.7037,
       "gld": 142.9,
       "gdx": 27.1773,
       "signals": {
@@ -1168,7 +1168,7 @@
       "defensive": 60,
       "positive": 1,
       "tests": 7,
-      "spy": 268.5024,
+      "spy": 268.5023,
       "gld": 148.38,
       "gdx": 24.3371,
       "signals": {
@@ -1187,7 +1187,7 @@
       "defensive": 70,
       "positive": 0,
       "tests": 7,
-      "spy": 234.9741,
+      "spy": 234.9742,
       "gld": 148.05,
       "gdx": 21.3854,
       "signals": {
@@ -1225,7 +1225,7 @@
       "defensive": 50,
       "positive": 2,
       "tests": 7,
-      "spy": 277.429,
+      "spy": 277.4292,
       "gld": 162.91,
       "gdx": 31.8554,
       "signals": {
@@ -1244,7 +1244,7 @@
       "defensive": 30,
       "positive": 4,
       "tests": 7,
-      "spy": 282.3491,
+      "spy": 282.3492,
       "gld": 167.37,
       "gdx": 34.0459,
       "signals": {
@@ -1263,7 +1263,7 @@
       "defensive": 20,
       "positive": 5,
       "tests": 7,
-      "spy": 298.9772,
+      "spy": 298.9773,
       "gld": 185.43,
       "gdx": 39.8564,
       "signals": {
@@ -1282,7 +1282,7 @@
       "defensive": 40,
       "positive": 3,
       "tests": 7,
-      "spy": 319.8449,
+      "spy": 319.8448,
       "gld": 184.83,
       "gdx": 39.2345,
       "signals": {
@@ -1320,9 +1320,9 @@
       "defensive": 10,
       "positive": 6,
       "tests": 7,
-      "spy": 300.1925,
+      "spy": 300.1924,
       "gld": 176.2,
-      "gdx": 34.7978,
+      "gdx": 34.7977,
       "signals": {
         "Broad US market trend": true,
         "Market breadth": true,
@@ -1396,7 +1396,7 @@
       "defensive": 10,
       "positive": 6,
       "tests": 7,
-      "spy": 351.1604,
+      "spy": 351.1605,
       "gld": 161.81,
       "gdx": 29.0453,
       "signals": {
@@ -1415,7 +1415,7 @@
       "defensive": 0,
       "positive": 7,
       "tests": 7,
-      "spy": 367.1029,
+      "spy": 367.1028,
       "gld": 159.96,
       "gdx": 30.3236,
       "signals": {
@@ -1472,7 +1472,7 @@
       "defensive": 40,
       "positive": 3,
       "tests": 7,
-      "spy": 397.79,
+      "spy": 397.7901,
       "gld": 165.63,
       "gdx": 31.7045,
       "signals": {
@@ -1529,7 +1529,7 @@
       "defensive": 20,
       "positive": 5,
       "tests": 7,
-      "spy": 400.0714,
+      "spy": 400.0713,
       "gld": 164.22,
       "gdx": 27.4965,
       "signals": {
@@ -1548,7 +1548,7 @@
       "defensive": 20,
       "positive": 5,
       "tests": 7,
-      "spy": 428.1418,
+      "spy": 428.1417,
       "gld": 166.65,
       "gdx": 29.5865,
       "signals": {
@@ -1643,7 +1643,7 @@
       "defensive": 30,
       "positive": 4,
       "tests": 7,
-      "spy": 423.8392,
+      "spy": 423.8391,
       "gld": 180.65,
       "gdx": 36.4075,
       "signals": {
@@ -1662,7 +1662,7 @@
       "defensive": 40,
       "positive": 3,
       "tests": 7,
-      "spy": 386.6391,
+      "spy": 386.6392,
       "gld": 176.91,
       "gdx": 33.2177,
       "signals": {
@@ -1700,7 +1700,7 @@
       "defensive": 50,
       "positive": 2,
       "tests": 7,
-      "spy": 355.5576,
+      "spy": 355.5574,
       "gld": 168.46,
       "gdx": 25.9932,
       "signals": {
@@ -1738,7 +1738,7 @@
       "defensive": 40,
       "positive": 3,
       "tests": 7,
-      "spy": 372.4566,
+      "spy": 372.4565,
       "gld": 159.27,
       "gdx": 22.5945,
       "signals": {
@@ -1776,7 +1776,7 @@
       "defensive": 30,
       "positive": 4,
       "tests": 7,
-      "spy": 365.4974,
+      "spy": 365.4976,
       "gld": 151.91,
       "gdx": 22.9363,
       "signals": {
@@ -1795,7 +1795,7 @@
       "defensive": 20,
       "positive": 5,
       "tests": 7,
-      "spy": 385.8162,
+      "spy": 385.8161,
       "gld": 164.81,
       "gdx": 27.5786,
       "signals": {
@@ -1816,7 +1816,7 @@
       "tests": 7,
       "spy": 363.5822,
       "gld": 169.64,
-      "gdx": 27.6689,
+      "gdx": 27.6688,
       "signals": {
         "Broad US market trend": true,
         "Market breadth": true,
@@ -1833,7 +1833,7 @@
       "defensive": 30,
       "positive": 4,
       "tests": 7,
-      "spy": 386.447,
+      "spy": 386.4469,
       "gld": 179.41,
       "gdx": 30.9127,
       "signals": {
@@ -1909,7 +1909,7 @@
       "defensive": 40,
       "positive": 3,
       "tests": 7,
-      "spy": 398.7728,
+      "spy": 398.7727,
       "gld": 182.32,
       "gdx": 29.841,
       "signals": {
@@ -1928,7 +1928,7 @@
       "defensive": 30,
       "positive": 4,
       "tests": 7,
-      "spy": 424.6132,
+      "spy": 424.6131,
       "gld": 178.27,
       "gdx": 29.0687,
       "signals": {
@@ -1985,7 +1985,7 @@
       "defensive": 30,
       "positive": 4,
       "tests": 7,
-      "spy": 410.9229,
+      "spy": 410.9228,
       "gld": 171.45,
       "gdx": 25.9794,
       "signals": {
@@ -2042,7 +2042,7 @@
       "defensive": 10,
       "positive": 6,
       "tests": 7,
-      "spy": 458.7527,
+      "spy": 458.7528,
       "gld": 191.17,
       "gdx": 30.4292,
       "signals": {
@@ -2080,7 +2080,7 @@
       "defensive": 20,
       "positive": 5,
       "tests": 7,
-      "spy": 490.3812,
+      "spy": 490.3813,
       "gld": 189.31,
       "gdx": 25.8663,
       "signals": {
@@ -2137,7 +2137,7 @@
       "defensive": 30,
       "positive": 4,
       "tests": 7,
-      "spy": 510.5807,
+      "spy": 510.5808,
       "gld": 215.3,
       "gdx": 34.6388,
       "signals": {
@@ -2213,7 +2213,7 @@
       "defensive": 20,
       "positive": 5,
       "tests": 7,
-      "spy": 558.9953,
+      "spy": 558.9954,
       "gld": 243.06,
       "gdx": 39.0742,
       "signals": {
@@ -2270,7 +2270,7 @@
       "defensive": 20,
       "positive": 5,
       "tests": 7,
-      "spy": 572.9202,
+      "spy": 572.92,
       "gld": 242.13,
       "gdx": 33.6655,
       "signals": {
@@ -2289,7 +2289,7 @@
       "defensive": 20,
       "positive": 5,
       "tests": 7,
-      "spy": 588.3065,
+      "spy": 588.3066,
       "gld": 258.56,
       "gdx": 38.6791,
       "signals": {
@@ -2308,7 +2308,7 @@
       "defensive": 50,
       "positive": 2,
       "tests": 7,
-      "spy": 580.8383,
+      "spy": 580.8382,
       "gld": 263.27,
       "gdx": 39.4336,
       "signals": {
@@ -2327,7 +2327,7 @@
       "defensive": 50,
       "positive": 2,
       "tests": 7,
-      "spy": 548.4743,
+      "spy": 548.4744,
       "gld": 288.14,
       "gdx": 45.6385,
       "signals": {
@@ -2365,7 +2365,7 @@
       "defensive": 50,
       "positive": 2,
       "tests": 7,
-      "spy": 577.889,
+      "spy": 577.8889,
       "gld": 303.6,
       "gdx": 50.2848,
       "signals": {
@@ -2403,7 +2403,7 @@
       "defensive": 30,
       "positive": 4,
       "tests": 7,
-      "spy": 621.5781,
+      "spy": 621.578,
       "gld": 302.96,
       "gdx": 51.2677,
       "signals": {
@@ -2721,7 +2721,7 @@
       }
     },
     {
-      "date": "2026-12-20",
+      "date": "2026-12-22",
       "growth": 50,
       "defensive": 50,
       "positive": 2,

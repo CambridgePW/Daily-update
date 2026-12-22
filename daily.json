@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-20T23:46:53.830303+00:00",
+  "generated_at_utc": "2026-12-22T02:20:08.165570+00:00",
   "regime": "MIXED / CAUTIOUS",
   "score": 0.2,
   "coverage": 5,
@@ -39,79 +39,79 @@
   "readings": [
     {
       "name": "US 10Y yield (market proxy)",
-      "date": "2026-12-18",
-      "value": 4.979,
-      "previous": 4.9710001945495605,
+      "date": "2026-12-21",
+      "value": 5.01,
+      "previous": 4.979000091552734,
       "status": "ok",
       "source": "https://query1.finance.yahoo.com/v8/finance/chart/%5ETNX?range=1y&interval=1d",
       "unit": "index/market price",
       "trends": {
         "3m": {
-          "value": -0.38,
+          "value": 0.95,
           "unit": "%",
-          "base_date": "2026-09-18"
+          "base_date": "2026-09-21"
         },
         "6m": {
-          "value": 11.86,
+          "value": 11.11,
           "unit": "%",
-          "base_date": "2026-06-18"
+          "base_date": "2026-06-22"
         },
         "12m": {
-          "value": 20.97,
+          "value": 20.17,
           "unit": "%",
-          "base_date": "2025-12-18"
+          "base_date": "2025-12-22"
         }
       },
       "volume_signal": null
     },
     {
       "name": "US 5Y yield (market proxy)",
-      "date": "2026-12-18",
-      "value": 4.818,
-      "previous": 4.804999828338623,
+      "date": "2026-12-21",
+      "value": 4.854,
+      "previous": 4.817999839782715,
       "status": "ok",
       "source": "https://query1.finance.yahoo.com/v8/finance/chart/%5EFVX?range=1y&interval=1d",
       "unit": "index/market price",
       "trends": {
         "3m": {
-          "value": -0.78,
+          "value": 0.41,
           "unit": "%",
-          "base_date": "2026-09-18"
+          "base_date": "2026-09-21"
         },
         "6m": {
-          "value": 14.04,
+          "value": 13.23,
           "unit": "%",
-          "base_date": "2026-06-18"
+          "base_date": "2026-06-22"
         },
         "12m": {
-          "value": 31.64,
+          "value": 30.55,
           "unit": "%",
-          "base_date": "2025-12-18"
+          "base_date": "2025-12-22"
         }
       },
       "volume_signal": null
     },
     {
       "name": "Gold futures USD/oz",
-      "date": "2026-12-20",
-      "value": 3684.7,
+      "date": "2026-12-22",
+      "value": 3630.8,
       "previous": 3677.89990234375,
       "status": "ok",
       "source": "https://query1.finance.yahoo.com/v8/finance/chart/GC%3DF?range=1y&interval=1d",
       "unit": "index/market price",
       "trends": {
         "3m": {
-          "value": -15.95,
+          "value": -17.04,
           "unit": "%",
-          "base_date": "2026-09-21"
+          "base_date": "2026-09-22"
         },
         "6m": {
-          "value": -12.33,
+          "value": -12.5,
           "unit": "%",
-          "base_date": "2026-06-22"
+          "base_date": "2026-06-23"
         },
         "12m": {
-          "value": -17.56,
+          "value": -18.76,
           "unit": "%",
           "base_date": "2025-12-22"
         }
@@ -138,61 +138,61 @@
           "base_date": "2026-06-18"
         },
         "12m": {
-          "value": -12.21,
+          "value": -14.54,
           "unit": "%",
-          "base_date": "2025-12-19"
+          "base_date": "2025-12-22"
         }
       },
       "volume_signal": null
     },
     {
       "name": "AUD/USD",
-      "date": "2026-12-20",
-      "value": 0.6468,
-      "previous": 0.6445998549461365,
+      "date": "2026-12-22",
+      "value": 0.649,
+      "previous": 0.6464600563049316,
       "status": "ok",
       "source": "https://query1.finance.yahoo.com/v8/finance/chart/AUDUSD%3DX?range=1y&interval=1d",
       "unit": "index/market price",
       "trends": {
         "3m": {
-          "value": -9.18,
+          "value": -8.75,
           "unit": "%",
-          "base_date": "2026-09-20"
+          "base_date": "2026-09-22"
         },
         "6m": {
-          "value": -7.64,
+          "value": -6.15,
           "unit": "%",
-          "base_date": "2026-06-21"
+          "base_date": "2026-06-23"
         },
         "12m": {
-          "value": -2.21,
+          "value": -1.82,
           "unit": "%",
-          "base_date": "2025-12-19"
+          "base_date": "2025-12-22"
         }
       },
       "volume_signal": null
     },
     {
       "name": "US Dollar Index (DXY)",
-      "date": "2026-12-20",
-      "value": 106.375,
+      "date": "2026-12-22",
+      "value": 106.254,
       "previous": 106.29000091552734,
       "status": "ok",
       "source": "https://query1.finance.yahoo.com/v8/finance/chart/DX-Y.NYB?range=1y&interval=1d",
       "unit": "index/market price",
       "trends": {
         "3m": {
-          "value": 5.92,
+          "value": 5.62,
           "unit": "%",
-          "base_date": "2026-09-21"
+          "base_date": "2026-09-22"
         },
         "6m": {
-          "value": 5.3,
+          "value": 4.78,
           "unit": "%",
-          "base_date": "2026-06-22"
+          "base_date": "2026-06-23"
         },
         "12m": {
-          "value": 8.23,
+          "value": 8.1,
           "unit": "%",
           "base_date": "2025-12-22"
         }
@@ -201,25 +201,25 @@
     },
     {
       "name": "US real 10Y yield",
-      "date": "2026-12-18",
-      "value": 2.84,
-      "previous": 2.86,
+      "date": "2026-12-21",
+      "value": 2.87,
+      "previous": 2.84,
       "status": "ok",
       "unit": "%",
       "source": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/2026/all?type=daily_treasury_real_yield_curve&field_tdr_date_value=2026&page&_format=csv",
       "trends": {
         "3m": {
-          "value": 16.0,
+          "value": 25.0,
           "unit": "bp",
-          "base_date": "2026-09-18"
+          "base_date": "2026-09-21"
         },
         "6m": {
-          "value": 63.0,
+          "value": 59.0,
           "unit": "bp",
-          "base_date": "2026-06-18"
+          "base_date": "2026-06-22"
         },
         "12m": {
-          "value": 90.0,
+          "value": 93.0,
           "unit": "bp",
           "base_date": "2026-01-02"
         }
@@ -332,27 +332,27 @@
     },
     {
       "name": "High yield spread",
-      "date": "2026-12-17",
-      "value": 3.71,
-      "previous": 3.89,
+      "date": "2026-12-18",
+      "value": 3.65,
+      "previous": 3.71,
       "status": "ok",
       "source": "https://api.stlouisfed.org/fred/series/observations?series_id=BAMLH0A0HYM2",
       "unit": "official FRED series",
       "trends": {
         "3m": {
-          "value": 101.0,
+          "value": 97.0,
           "unit": "bp",
-          "base_date": "2026-09-17"
+          "base_date": "2026-09-18"
         },
         "6m": {
-          "value": 105.0,
+          "value": 99.0,
           "unit": "bp",
-          "base_date": "2026-06-18"
+          "base_date": "2026-06-19"
         },
         "12m": {
-          "value": 72.0,
+          "value": 70.0,
           "unit": "bp",
-          "base_date": "2025-12-17"
+          "base_date": "2025-12-18"
         }
       }
     },
@@ -410,25 +410,25 @@
     },
     {
       "name": "Brent crude futures",
-      "date": "2026-12-20",
-      "value": 88.24,
+      "date": "2026-12-22",
+      "value": 88.37,
       "previous": 90.0199966430664,
       "status": "ok",
       "source": "https://query1.finance.yahoo.com/v8/finance/chart/BZ%3DF?range=1y&interval=1d",
       "unit": "index/market price",
       "trends": {
         "3m": {
-          "value": -12.06,
+          "value": -10.96,
           "unit": "%",
-          "base_date": "2026-09-21"
+          "base_date": "2026-09-22"
         },
         "6m": {
-          "value": 13.27,
+          "value": 14.65,
           "unit": "%",
-          "base_date": "2026-06-22"
+          "base_date": "2026-06-23"
         },
         "12m": {
-          "value": 42.16,
+          "value": 42.37,
           "unit": "%",
           "base_date": "2025-12-22"
         }
@@ -437,89 +437,89 @@
     },
     {
       "name": "S&P 500",
-      "date": "2026-12-18",
-      "value": 7301.3301,
-      "previous": 7196.60009765625,
+      "date": "2026-12-21",
+      "value": 7349.1602,
+      "previous": 7301.330078125,
       "status": "ok",
       "source": "https://query1.finance.yahoo.com/v8/finance/chart/%5EGSPC?range=1y&interval=1d",
       "unit": "index/market price",
       "trends": {
         "3m": {
-          "value": -4.56,
+          "value": -5.35,
           "unit": "%",
-          "base_date": "2026-09-18"
+          "base_date": "2026-09-21"
         },
         "6m": {
-          "value": -2.66,
+          "value": -1.65,
           "unit": "%",
-          "base_date": "2026-06-18"
+          "base_date": "2026-06-22"
         },
         "12m": {
-          "value": 6.83,
+          "value": 6.84,
           "unit": "%",
-          "base_date": "2025-12-19"
+          "base_date": "2025-12-22"
         }
       },
       "volume_signal": {
-        "ratio_to_20d": 1.61,
+        "ratio_to_20d": 0.52,
         "direction": "up",
         "note": "Reported index volume; not consolidated exchange volume"
       }
     },
     {
       "name": "Nasdaq",
-      "date": "2026-12-18",
-      "value": 24888.1797,
-      "previous": 24420.1796875,
+      "date": "2026-12-21",
+      "value": 25017.2832,
+      "previous": 24888.1796875,
       "status": "ok",
       "source": "https://query1.finance.yahoo.com/v8/finance/chart/%5EIXIC?range=1y&interval=1d",
       "unit": "index/market price",
       "trends": {
         "3m": {
-          "value": -6.16,
+          "value": -7.76,
           "unit": "%",
-          "base_date": "2026-09-18"
+          "base_date": "2026-09-21"
         },
         "6m": {
-          "value": -6.15,
+          "value": -4.39,
           "unit": "%",
-          "base_date": "2026-06-18"
+          "base_date": "2026-06-22"
         },
         "12m": {
           "value": 6.78,
           "unit": "%",
-          "base_date": "2025-12-19"
+          "base_date": "2025-12-22"
         }
       },
       "volume_signal": {
-        "ratio_to_20d": 1.37,
+        "ratio_to_20d": 0.8,
         "direction": "up",
         "note": "Reported index volume; not consolidated exchange volume"
       }
     },
     {
       "name": "VIX",
-      "date": "2026-12-18",
-      "value": 17.39,
-      "previous": 20.3799991607666,
+      "date": "2026-12-21",
+      "value": 17.0,
+      "previous": 17.389999389648438,
       "status": "ok",
       "source": "https://query1.finance.yahoo.com/v8/finance/chart/%5EVIX?range=1y&interval=1d",
       "unit": "index/market price",
       "trends": {
         "3m": {
-          "value": 17.42,
+          "value": 14.32,
           "unit": "%",
-          "base_date": "2026-09-18"
+          "base_date": "2026-09-21"
         },
         "6m": {
-          "value": 6.04,
+          "value": -1.62,
           "unit": "%",
-          "base_date": "2026-06-18"
+          "base_date": "2026-06-22"
         },
         "12m": {
-          "value": 3.08,
+          "value": 20.74,
           "unit": "%",
-          "base_date": "2025-12-18"
+          "base_date": "2025-12-22"
         }
       },
       "volume_signal": null
@@ -544,9 +544,9 @@
           "base_date": "2026-06-18"
         },
         "12m": {
-          "value": -5.38,
+          "value": -5.46,
           "unit": "%",
-          "base_date": "2025-12-19"
+          "base_date": "2025-12-22"
         }
       },
       "volume_signal": null
@@ -571,9 +571,9 @@
           "base_date": "2026-06-18"
         },
         "12m": {
-          "value": -6.29,
+          "value": -6.28,
           "unit": "%",
-          "base_date": "2025-12-19"
+          "base_date": "2025-12-22"
         }
       },
       "volume_signal": null
@@ -598,9 +598,9 @@
           "base_date": "2026-06-18"
         },
         "12m": {
-          "value": -3.43,
+          "value": -3.82,
           "unit": "%",
-          "base_date": "2025-12-19"
+          "base_date": "2025-12-22"
         }
       },
       "volume_signal": null
@@ -625,9 +625,9 @@
           "base_date": "2026-06-18"
         },
         "12m": {
-          "value": 13.15,
+          "value": 14.46,
           "unit": "%",
-          "base_date": "2025-12-19"
+          "base_date": "2025-12-22"
         }
       },
       "volume_signal": null
@@ -652,9 +652,9 @@
           "base_date": "2026-06-18"
         },
         "12m": {
-          "value": 11.49,
+          "value": 11.11,
           "unit": "%",
-          "base_date": "2025-12-19"
+          "base_date": "2025-12-22"
         }
       },
       "volume_signal": null
@@ -679,9 +679,9 @@
           "base_date": "2026-06-18"
         },
         "12m": {
-          "value": 6.88,
+          "value": 6.21,
           "unit": "%",
-          "base_date": "2025-12-19"
+          "base_date": "2025-12-22"
         }
       },
       "volume_signal": null
@@ -706,9 +706,9 @@
           "base_date": "2026-06-18"
         },
         "12m": {
-          "value": 6.39,
+          "value": 5.22,
           "unit": "%",
-          "base_date": "2025-12-19"
+          "base_date": "2025-12-22"
         }
       },
       "volume_signal": null
@@ -733,9 +733,9 @@
           "base_date": "2026-06-18"
         },
         "12m": {
-          "value": -9.0,
+          "value": -8.88,
           "unit": "%",
-          "base_date": "2025-12-19"
+          "base_date": "2025-12-22"
         }
       },
       "volume_signal": null
@@ -760,121 +760,120 @@
           "base_date": "2026-06-18"
         },
         "12m": {
-          "value": -8.89,
+          "value": -8.84,
           "unit": "%",
-          "base_date": "2025-12-19"
+          "base_date": "2025-12-22"
         }
       },
       "volume_signal": null
     },
     {
       "name": "Australian equities ETF (VAS)",
-      "date": "2026-12-20",
-      "value": 110.03,
+      "date": "2026-12-22",
+      "value": 110.27,
       "previous": 109.08000183105469,
       "status": "ok",
       "source": "https://query1.finance.yahoo.com/v8/finance/chart/VAS.AX?range=1y&interval=1d",
       "unit": "index/market price",
       "trends": {
         "3m": {
-          "value": 0.59,
+          "value": 0.45,
           "unit": "%",
-          "base_date": "2026-09-21"
+          "base_date": "2026-09-22"
         },
         "6m": {
-          "value": 0.36,
+          "value": 0.9,
           "unit": "%",
-          "base_date": "2026-06-22"
+          "base_date": "2026-06-23"
         },
         "12m": {
-          "value": 1.36,
+          "value": 0.47,
           "unit": "%",
-          "base_date": "2025-12-21"
+          "base_date": "2025-12-22"
         }
       },
       "volume_signal": null
     },
     {
       "name": "Australian resources ETF (MVR)",
-      "date": "2026-12-20",
-      "value": 45.59,
+      "date": "2026-12-22",
+      "value": 45.79,
       "previous": 45.25,
       "status": "ok",
       "source": "https://query1.finance.yahoo.com/v8/finance/chart/MVR.AX?range=1y&interval=1d",
       "unit": "index/market price",
       "trends": {
         "3m": {
-          "value": -5.08,
+          "value": -4.76,
           "unit": "%",
-          "base_date": "2026-09-21"
+          "base_date": "2026-09-22"
         },
         "6m": {
-          "value": -4.84,
+          "value": -2.76,
           "unit": "%",
-          "base_date": "2026-06-22"
+          "base_date": "2026-06-23"
         },
         "12m": {
-          "value": 3.8,
+          "value": 2.78,
           "unit": "%",
-          "base_date": "2025-12-21"
+          "base_date": "2025-12-22"
         }
       },
       "volume_signal": null
     },
     {
       "name": "Australian quality ETF (AQLT)",
-      "date": "2026-12-20",
-      "value": 36.87,
+      "date": "2026-12-22",
+      "value": 37.13,
       "previous": 36.45000076293945,
       "status": "ok",
       "source": "https://query1.finance.yahoo.com/v8/finance/chart/AQLT.AX?range=1y&interval=1d",
       "unit": "index/market price",
       "trends": {
         "3m": {
-          "value": 5.74,
+          "value": 6.27,
           "unit": "%",
-          "base_date": "2026-09-21"
+          "base_date": "2026-09-22"
         },
         "6m": {
-          "value": 7.31,
+          "value": 8.66,
           "unit": "%",
-          "base_date": "2026-06-22"
+          "base_date": "2026-06-23"
         },
         "12m": {
-          "value": 8.35,
+          "value": 7.19,
           "unit": "%",
-          "base_date": "2025-12-21"
+          "base_date": "2025-12-22"
         }
       },
       "volume_signal": null
     },
     {
       "name": "Developed markets ETF (VEU)",
-      "date": "2026-12-17",
-      "value": 76.8,
-      "previous": 75.20999908447266,
-      "status": "last_known",
+      "date": "2026-12-18",
+      "value": 75.38,
+      "previous": 76.80000305175781,
+      "status": "ok",
       "source": "https://query1.finance.yahoo.com/v8/finance/chart/VEU?range=1y&interval=1d",
       "unit": "index/market price",
       "trends": {
         "3m": {
-          "value": -9.12,
+          "value": -10.11,
           "unit": "%",
-          "base_date": "2026-09-17"
+          "base_date": "2026-09-18"
         },
         "6m": {
-          "value": -9.56,
+          "value": -11.23,
           "unit": "%",
           "base_date": "2026-06-18"
         },
         "12m": {
-          "value": 4.4,
+          "value": 2.95,
           "unit": "%",
-          "base_date": "2025-12-18"
+          "base_date": "2025-12-22"
         }
       },
-      "volume_signal": null,
-      "error": "HTTP Error 401: Unauthorized"
+      "volume_signal": null
     },
     {
       "name": "Emerging markets ETF (VWO)",
@@ -896,9 +895,9 @@
           "base_date": "2026-06-18"
         },
         "12m": {
-          "value": -0.88,
+          "value": -1.52,
           "unit": "%",
-          "base_date": "2025-12-19"
+          "base_date": "2025-12-22"
         }
       },
       "volume_signal": null
@@ -923,36 +922,36 @@
           "base_date": "2026-06-18"
         },
         "12m": {
-          "value": 16.95,
+          "value": 16.49,
           "unit": "%",
-          "base_date": "2025-12-19"
+          "base_date": "2025-12-22"
         }
       },
       "volume_signal": null
     },
     {
       "name": "Australian government bonds ETF (IAF)",
-      "date": "2026-12-20",
-      "value": 103.07,
+      "date": "2026-12-22",
+      "value": 103.04,
       "previous": 103.12999725341797,
       "status": "ok",
       "source": "https://query1.finance.yahoo.com/v8/finance/chart/IAF.AX?range=1y&interval=1d",
       "unit": "index/market price",
       "trends": {
         "3m": {
-          "value": 2.76,
+          "value": 2.71,
           "unit": "%",
-          "base_date": "2026-09-21"
+          "base_date": "2026-09-22"
         },
         "6m": {
-          "value": 1.04,
+          "value": 0.78,
           "unit": "%",
-          "base_date": "2026-06-22"
+          "base_date": "2026-06-23"
         },
         "12m": {
-          "value": 1.45,
+          "value": 1.23,
           "unit": "%",
-          "base_date": "2025-12-21"
+          "base_date": "2025-12-22"
         }
       },
       "volume_signal": null
@@ -975,9 +974,9 @@
           "base_date": "2026-06-18"
         },
         "12m": {
-          "value": 0.91,
+          "value": 0.82,
           "unit": "pp",
-          "base_date": "2025-12-19"
+          "base_date": "2025-12-22"
         }
       },
       "source": "https://query1.finance.yahoo.com/v8/finance/chart/HYG?range=1y&interval=1d",
@@ -1002,9 +1001,9 @@
           "base_date": "2026-06-18"
         },
         "12m": {
-          "value": -16.58,
+          "value": -18.28,
           "unit": "pp",
-          "base_date": "2025-12-19"
+          "base_date": "2025-12-22"
         }
       },
       "source": "https://query1.finance.yahoo.com/v8/finance/chart/XLY?range=1y&interval=1d",
@@ -1029,9 +1028,9 @@
           "base_date": "2026-06-18"
         },
         "12m": {
-          "value": 4.61,
+          "value": 4.9,
           "unit": "pp",
-          "base_date": "2025-12-19"
+          "base_date": "2025-12-22"
         }
       },
       "source": "https://query1.finance.yahoo.com/v8/finance/chart/RSP?range=1y&interval=1d",
@@ -1045,23 +1044,23 @@
       "sector": "Healthcare",
       "style": "Defensive",
       "status": "ok",
-      "date": "2026-12-20",
-      "price": 195.84,
+      "date": "2026-12-22",
+      "price": 194.76,
       "trends": {
         "3m": {
-          "value": 9.84,
+          "value": 7.77,
           "unit": "%",
-          "base_date": "2026-09-21"
+          "base_date": "2026-09-22"
         },
         "6m": {
-          "value": 73.49,
+          "value": 73.83,
           "unit": "%",
-          "base_date": "2026-06-22"
+          "base_date": "2026-06-23"
         },
         "12m": {
-          "value": 11.08,
+          "value": 10.87,
           "unit": "%",
-          "base_date": "2025-12-21"
+          "base_date": "2025-12-22"
         }
       },
       "source": "https://query1.finance.yahoo.com/v8/finance/chart/CSL.AX?range=1y&interval=1d"
@@ -1071,23 +1070,23 @@
       "sector": "Healthcare",
       "style": "Defensive",
       "status": "ok",
-      "date": "2026-12-20",
-      "price": 22.885,
+      "date": "2026-12-22",
+      "price": 22.84,
       "trends": {
         "3m": {
-          "value": 17.54,
+          "value": 19.39,
           "unit": "%",
-          "base_date": "2026-09-21"
+          "base_date": "2026-09-22"
         },
         "6m": {
-          "value": 15.52,
+          "value": 15.18,
           "unit": "%",
-          "base_date": "2026-06-22"
+          "base_date": "2026-06-23"
         },
         "12m": {
-          "value": 1.49,
+          "value": 0.18,
           "unit": "%",
-          "base_date": "2025-12-21"
+          "base_date": "2025-12-22"
         }
       },
       "source": "https://query1.finance.yahoo.com/v8/finance/chart/SHL.AX?range=1y&interval=1d"
@@ -1097,23 +1096,23 @@
       "sector": "Consumer staples",
       "style": "Defensive",
       "status": "ok",
-      "date": "2026-12-20",
-      "price": 36.03,
+      "date": "2026-12-22",
+      "price": 35.86,
       "trends": {
         "3m": {
-          "value": -5.43,
+          "value": -5.46,
           "unit": "%",
-          "base_date": "2026-09-21"
+          "base_date": "2026-09-22"
         },
         "6m": {
-          "value": -6.54,
+          "value": -7.43,
           "unit": "%",
-          "base_date": "2026-06-22"
+          "base_date": "2026-06-23"
         },
         "12m": {
-          "value": 22.63,
+          "value": 22.06,
           "unit": "%",
-          "base_date": "2025-12-21"
+          "base_date": "2025-12-22"
         }
       },
       "source": "https://query1.finance.yahoo.com/v8/finance/chart/WOW.AX?range=1y&interval=1d"
@@ -1123,23 +1122,23 @@
       "sector": "Consumer staples",
       "style": "Defensive",
       "status": "ok",
-      "date": "2026-12-20",
-      "price": 23.635,
+      "date": "2026-12-22",
+      "price": 23.48,
       "trends": {
         "3m": {
-          "value": 2.98,
+          "value": 2.31,
           "unit": "%",
-          "base_date": "2026-09-21"
+          "base_date": "2026-09-22"
         },
         "6m": {
-          "value": -0.23,
+          "value": -1.59,
           "unit": "%",
-          "base_date": "2026-06-22"
+          "base_date": "2026-06-23"
         },
         "12m": {
-          "value": 9.07,
+          "value": 8.6,
           "unit": "%",
-          "base_date": "2025-12-21"
+          "base_date": "2025-12-22"
         }
       },
       "source": "https://query1.finance.yahoo.com/v8/finance/chart/COL.AX?range=1y&interval=1d"
@@ -1149,23 +1148,23 @@
       "sector": "Telecommunications",
       "style": "Defensive",
       "status": "ok",
-      "date": "2026-12-20",
-      "price": 5.19,
+      "date": "2026-12-22",
+      "price": 5.185,
       "trends": {
         "3m": {
-          "value": 7.45,
+          "value": 7.35,
           "unit": "%",
-          "base_date": "2026-09-21"
+          "base_date": "2026-09-22"
         },
         "6m": {
-          "value": 2.98,
+          "value": 1.27,
           "unit": "%",
-          "base_date": "2026-06-22"
+          "base_date": "2026-06-23"
         },
         "12m": {
-          "value": 7.23,
+          "value": 6.69,
           "unit": "%",
-          "base_date": "2025-12-21"
+          "base_date": "2025-12-22"
         }
       },
       "source": "https://query1.finance.yahoo.com/v8/finance/chart/TLS.AX?range=1y&interval=1d"
@@ -1175,23 +1174,23 @@
       "sector": "Infrastructure",
       "style": "Defensive",
       "status": "ok",
-      "date": "2026-12-20",
-      "price": 15.14,
+      "date": "2026-12-22",
+      "price": 15.0,
       "trends": {
         "3m": {
-          "value": 14.09,
+          "value": 13.55,
           "unit": "%",
-          "base_date": "2026-09-21"
+          "base_date": "2026-09-22"
         },
         "6m": {
-          "value": 0.13,
+          "value": -1.25,
           "unit": "%",
-          "base_date": "2026-06-22"
+          "base_date": "2026-06-23"
         },
         "12m": {
-          "value": 4.78,
+          "value": 3.09,
           "unit": "%",
-          "base_date": "2025-12-21"
+          "base_date": "2025-12-22"
         }
       },
       "source": "https://query1.finance.yahoo.com/v8/finance/chart/TCL.AX?range=1y&interval=1d"
@@ -1200,10 +1199,26 @@
       "symbol": "BHP",
       "sector": "Resources",
       "style": "Cyclical",
-      "status": "unavailable",
-      "date": null,
-      "price": null,
-      "trends": {},
+      "status": "ok",
+      "date": "2026-12-22",
+      "price": 57.91,
+      "trends": {
+        "3m": {
+          "value": -5.41,
+          "unit": "%",
+          "base_date": "2026-09-22"
+        },
+        "6m": {
+          "value": -3.35,
+          "unit": "%",
+          "base_date": "2026-06-23"
+        },
+        "12m": {
+          "value": 27.05,
+          "unit": "%",
+          "base_date": "2025-12-22"
+        }
+      },
       "source": "https://query1.finance.yahoo.com/v8/finance/chart/BHP.AX?range=1y&interval=1d"
     },
     {
@@ -1211,23 +1226,23 @@
       "sector": "Resources",
       "style": "Cyclical",
       "status": "ok",
-      "date": "2026-12-20",
-      "price": 148.65,
+      "date": "2026-12-22",
+      "price": 148.105,
       "trends": {
         "3m": {
-          "value": -10.52,
+          "value": -10.94,
           "unit": "%",
-          "base_date": "2026-09-21"
+          "base_date": "2026-09-22"
         },
         "6m": {
-          "value": -15.53,
+          "value": -15.86,
           "unit": "%",
-          "base_date": "2026-06-22"
+          "base_date": "2026-06-23"
         },
         "12m": {
-          "value": 2.86,
+          "value": 1.16,
           "unit": "%",
-          "base_date": "2025-12-21"
+          "base_date": "2025-12-22"
         }
       },
       "source": "https://query1.finance.yahoo.com/v8/finance/chart/RIO.AX?range=1y&interval=1d"
@@ -1237,23 +1252,23 @@
       "sector": "Consumer",
       "style": "Cyclical",
       "status": "ok",
-      "date": "2026-12-20",
-      "price": 74.1,
+      "date": "2026-12-22",
+      "price": 73.95,
       "trends": {
         "3m": {
-          "value": 1.87,
+          "value": 0.86,
           "unit": "%",
-          "base_date": "2026-09-21"
+          "base_date": "2026-09-22"
         },
         "6m": {
-          "value": -13.99,
+          "value": -14.45,
           "unit": "%",
-          "base_date": "2026-06-22"
+          "base_date": "2026-06-23"
         },
         "12m": {
-          "value": -8.48,
+          "value": -10.0,
           "unit": "%",
-          "base_date": "2025-12-21"
+          "base_date": "2025-12-22"
         }
       },
       "source": "https://query1.finance.yahoo.com/v8/finance/chart/WES.AX?range=1y&interval=1d"
@@ -1263,23 +1278,23 @@
       "sector": "Insurance",
       "style": "Cyclical",
       "status": "ok",
-      "date": "2026-12-20",
-      "price": 27.99,
+      "date": "2026-12-22",
+      "price": 28.195,
       "trends": {
         "3m": {
-          "value": 19.67,
+          "value": 21.48,
           "unit": "%",
-          "base_date": "2026-09-21"
+          "base_date": "2026-09-22"
         },
         "6m": {
-          "value": 14.57,
+          "value": 15.6,
           "unit": "%",
-          "base_date": "2026-06-22"
+          "base_date": "2026-06-23"
         },
         "12m": {
-          "value": 42.01,
+          "value": 40.27,
           "unit": "%",
-          "base_date": "2025-12-21"
+          "base_date": "2025-12-22"
         }
       },
       "source": "https://query1.finance.yahoo.com/v8/finance/chart/QBE.AX?range=1y&interval=1d"
@@ -1289,23 +1304,23 @@
       "sector": "Property",
       "style": "Growth",
       "status": "ok",
-      "date": "2026-12-20",
-      "price": 28.825,
+      "date": "2026-12-22",
+      "price": 28.73,
       "trends": {
         "3m": {
-          "value": 12.38,
+          "value": 10.5,
           "unit": "%",
-          "base_date": "2026-09-21"
+          "base_date": "2026-09-22"
         },
         "6m": {
-          "value": -8.64,
+          "value": -8.94,
           "unit": "%",
-          "base_date": "2026-06-22"
+          "base_date": "2026-06-23"
         },
         "12m": {
-          "value": -1.35,
+          "value": -9.17,
           "unit": "%",
-          "base_date": "2025-12-21"
+          "base_date": "2025-12-22"
         }
       },
       "source": "https://query1.finance.yahoo.com/v8/finance/chart/GMG.AX?range=1y&interval=1d"
@@ -1314,10 +1329,26 @@
       "symbol": "NWL",
       "sector": "Financial technology",
       "style": "Growth",
-      "status": "unavailable",
-      "date": null,
-      "price": null,
-      "trends": {},
+      "status": "ok",
+      "date": "2026-12-22",
+      "price": 16.895,
+      "trends": {
+        "3m": {
+          "value": -11.91,
+          "unit": "%",
+          "base_date": "2026-09-22"
+        },
+        "6m": {
+          "value": -16.81,
+          "unit": "%",
+          "base_date": "2026-06-23"
+        },
+        "12m": {
+          "value": -36.17,
+          "unit": "%",
+          "base_date": "2025-12-22"
+        }
+      },
       "source": "https://query1.finance.yahoo.com/v8/finance/chart/NWL.AX?range=1y&interval=1d"
     },
     {
@@ -1325,23 +1356,23 @@
       "sector": "Healthcare",
       "style": "Growth",
       "status": "ok",
-      "date": "2026-12-20",
-      "price": 13.73,
+      "date": "2026-12-22",
+      "price": 13.825,
       "trends": {
         "3m": {
-          "value": -12.88,
+          "value": -17.66,
           "unit": "%",
-          "base_date": "2026-09-21"
+          "base_date": "2026-09-22"
         },
         "6m": {
-          "value": -3.38,
+          "value": -5.05,
           "unit": "%",
-          "base_date": "2026-06-22"
+          "base_date": "2026-06-23"
         },
         "12m": {
-          "value": 15.28,
+          "value": 15.79,
           "unit": "%",
-          "base_date": "2025-12-21"
+          "base_date": "2025-12-22"
         }
       },
       "source": "https://query1.finance.yahoo.com/v8/finance/chart/TLX.AX?range=1y&interval=1d"
@@ -1351,23 +1382,23 @@
       "sector": "Technology",
       "style": "Growth",
       "status": "ok",
-      "date": "2026-12-20",
-      "price": 83.29,
+      "date": "2026-12-22",
+      "price": 83.44,
       "trends": {
         "3m": {
-          "value": 38.63,
+          "value": 36.67,
           "unit": "%",
-          "base_date": "2026-09-21"
+          "base_date": "2026-09-22"
         },
         "6m": {
-          "value": 21.38,
+          "value": 28.37,
           "unit": "%",
-          "base_date": "2026-06-22"
+          "base_date": "2026-06-23"
         },
         "12m": {
-          "value": -27.96,
+          "value": -27.73,
           "unit": "%",
-          "base_date": "2025-12-21"
+          "base_date": "2025-12-22"
         }
       },
       "source": "https://query1.finance.yahoo.com/v8/finance/chart/XRO.AX?range=1y&interval=1d"
@@ -1377,23 +1408,23 @@
       "sector": "Gold miners",
       "style": "Cyclical",
       "status": "ok",
-      "date": "2026-12-20",
-      "price": 6.225,
+      "date": "2026-12-22",
+      "price": 6.32,
       "trends": {
         "3m": {
-          "value": -5.97,
+          "value": -5.11,
           "unit": "%",
-          "base_date": "2026-09-21"
+          "base_date": "2026-09-22"
         },
         "6m": {
-          "value": 14.64,
+          "value": 19.25,
           "unit": "%",
-          "base_date": "2026-06-22"
+          "base_date": "2026-06-23"
         },
         "12m": {
-          "value": 8.07,
+          "value": 11.46,
           "unit": "%",
-          "base_date": "2025-12-21"
+          "base_date": "2025-12-22"
         }
       },
       "source": "https://query1.finance.yahoo.com/v8/finance/chart/PRU.AX?range=1y&interval=1d"
@@ -1403,23 +1434,23 @@
       "sector": "Gold miners",
       "style": "Cyclical",
       "status": "ok",
-      "date": "2026-12-20",
-      "price": 22.88,
+      "date": "2026-12-22",
+      "price": 22.115,
       "trends": {
         "3m": {
-          "value": 4.14,
+          "value": 0.84,
           "unit": "%",
-          "base_date": "2026-09-21"
+          "base_date": "2026-09-22"
         },
         "6m": {
-          "value": 7.92,
+          "value": 7.25,
           "unit": "%",
-          "base_date": "2026-06-22"
+          "base_date": "2026-06-23"
         },
         "12m": {
-          "value": -14.85,
+          "value": -17.17,
           "unit": "%",
-          "base_date": "2025-12-21"
+          "base_date": "2025-12-22"
         }
       },
       "source": "https://query1.finance.yahoo.com/v8/finance/chart/NST.AX?range=1y&interval=1d"
@@ -1440,21 +1471,21 @@
     },
     {
       "category": "Central banks",
-      "title": "Australian Dollar: What RBA cuts and Fed hikes in 2027 could mean for the Aussie - FXStreet",
-      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNSVBCZlBFYy14Z0FaZE1JM0U1cl9leDNWS1lacmZUOE10X1ZrNWg4NGR5dkR2cDJZSHYtUkZxTmF2WHFzM2VsVzkzcWg4TmUyejg2aUlyUjB5blF4RDdONm94UHpMaENCRWY5Y1lLVFBoSmwyUnBoSDEyNTQ0dnBCQnhabmdpaVMzUTExMkd4NlVnR216Yllxd2xtNWloeDJsMzZjM3dNRlQzSkdEUjRibVhMSXpfZjhHb0xRd0x4c3ZKendIRktOZXdWV1lQVFFROXNLYlJhcm1YcGs?oc=5",
-      "published": "Thu, 17 Dec 2026 17:03:17 GMT"
-    },
-    {
-      "category": "Central banks",
       "title": "Weak Australian Data Pulls RBA and Fed Policy Paths Further Apart - www.stonex.com",
       "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPX3hRbVR3U2xjby1qOGJIQmt0RkdLNHc0WXZxQXJCdmh0eWdYZEFYU1YybFhuN3d6RVlDMHZnaWFZY09GWUUxLXpTUXA3NnhyMGFQZjZnRndqUF9FcjhHV2psVkJkR0R1ZjdIbG5aYU1pNVB4UGVsYnVvSERKb01wV3g4Z2JuZmRKWlhjakR2RFVkcUNMaFVTTzItcDRJT1U4QmwzbjNxWQ?oc=5",
       "published": "Thu, 10 Dec 2026 12:17:49 GMT"
     },
     {
       "category": "Central banks",
-      "title": "The US Federal Reserve is defying Trump. The RBA should take notes - AFR",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNaFBrOVFUOW8ydnBwOXRsWVB0dmE1Z2pJd3h0RUZvdzJUZk9TeHFBQ3kwUHJSWE1mYl81cmJHRWQwVC1DdWxuOEQ4REV6czEyRWhGVC1zV3VHUkcteVhTRTJ0N0pZU3YzbWFYY1RkcTh3alJSekNzNnNiRDdUNk1yS3lxbEtDMVlBRjAyTWw5RDBJMGM5R3hPQ3VyTGYzOXFKczhGYTJ5c0pNMnMxNlZOd1Bha1p6XzQ?oc=5",
-      "published": "Mon, 14 Dec 2026 18:00:00 GMT"
+      "title": "Interest rates in focus as US eyes first increase since 2023 - CommBank",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQdF9MUFFaU2d0NE5wc0RIckhsTUVUME1OSGVkSDVVV2hCRmwwQUhDTFdzOUxwWkx0NEU5OVJtaTFoV29kMkxjSjItcHloRTN1Y3pqZ21HMzVUTzJYcTlrcUhGQlBDV1c1U0puMV9Ia04tYTAySFI0TzJaRkoyRTJVS3pGUnFrZWl6OVBBSFdfUll6WDkwUEZpU2gtUQ?oc=5",
+      "published": "Mon, 14 Sep 2026 07:00:00 GMT"
+    },
+    {
+      "category": "Central banks",
+      "title": "Australian Dollar's 125bp of RBA hikes this year meet a Fed that is still hiking - FXStreet",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQdXFFTmZjXzRWRkpsUlhoTkZoTFc1akJEdzYycGhBd2RLbHJmZTlyaEoweGg1WTY2bzRDbE10X2U2MjBXT0tfMW5LTTVpeUZwRDRhVFU5bkNyQ1FsUjJNa2xpNGFacmoxcjNmd2dFZU51WGxkNlBsSEhPUjVobEI5OHpNR21wM3NSXzJGQnRQcldPZ1NMaEVocDRsZ19vUVVXTkVxUTM5LUJmMHZlS3pKWk5rNmMzXzJqU1YxU2FhNmxocnM1?oc=5",
+      "published": "Tue, 08 Dec 2026 08:00:00 GMT"
     },
     {
       "category": "Credit",
@@ -1484,13 +1515,13 @@
       "category": "Credit",
       "title": "Gold loan boom raises risk as delinquencies climb and borrower stress surfaces - bfsi.economictimes.indiatimes.com",
       "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPdFB6dzAzU0NYTkNXTzYxQ1BQakhWRDlxVFVfVkE2enJTc3ozbFRCUmtKcEUyZkFPSlhWWTVHc3RPNWlPMHRIYVZvV09qLTFwUDAxRXV3VXFwSzBkUHQ3TGUyeExIR3g5LUw3STcxNmpPNjNhT0xwNmV6Y2czVXFrdGlJTHdPWVUyQWhXNGhOWk9SMVFkNmhmd1d3RmNwbjJ3R3FlZUd1Vm1SOXpKYm5zdkhMc0tZdFNGcTJGYllzRWRmcDNORmRPTFg1N0xsV2NsZ0lhSHlR0gHbAUFVX3lxTE9YZmlDX212ZHRFTFY4U0RlQWJQZTFXQjdIYzZJdHdrbUtnVml3emg5azdQV3VaZGhWWnRvQktQcHNlSmJ1Q19Zc3I5U1ZMLUNCQndKUVgyS0xlUWpEUGwyaXNRZWtuR183YmVIakdSaE81elItcVBYekZTQWhGVEFrZUtDU0FkU0x0V1hjRFFpZks2MDlHdHNBOWh6aDhNZ0lYR1BZQmdsN2ZyeTRrakpNbnNmMjlhdFpIUUpoWUhma2wtbVhaQ2VFai16RmV2aHFHMXozU2Utd0l5UQ?oc=5",
-      "published": "Sat, 24 Oct 2026 07:00:00 GMT"
+      "published": "Sun, 25 Oct 2026 07:00:00 GMT"
     },
     {
       "category": "Geopolitics",
       "title": "Behind China's renewed push to turn geopolitical turmoil into yuan gains - Reuters",
       "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPeGp4STNKSkVmNWU4M05ob1NPVmN0eW52U3JXSDhOZWNGRzh6VFBKX0VxMHRYVThaZnpMN0NKdkRKTTJMcmZpWDJsZTA5ZjRHTVA0Um5qNEZiRURVMUdkVUdNdDk5Z0F4ZUFKRkI0b0JXbWVHcGZ3cmtPaHp0ZTBaOFlvS0dfZHA3bEpZWmRYakZhWVQ3aFJTY25xMG5ZTC1CUlhpUzF5U3EyRTUxbXduQmdEak1QdDVhZHlRNmdB?oc=5",
-      "published": "Fri, 18 Dec 2026 03:39:35 GMT"
+      "published": "Thu, 17 Dec 2026 23:05:00 GMT"
     },
     {
       "category": "Geopolitics",
@@ -1518,15 +1549,9 @@
     },
     {
       "category": "Gold",
-      "title": "Central Banks Split on Gold as Price Swings - Yicai Global",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPWUdrMF96TGtJWi13SW1Kb09SSEh5b1VHVlFTUG1naDVTT1dxeDZGakphV2pKTEpwaFU2bmJTUjE0aDBoWlNOOWM1eGRZSTQ3dGViTldnaEY4UkpxS1dSN3E2U3h4TGFiN1c5U0s1cDhXbjByT3BMQ01YSmhfdXNSeHVn?oc=5",
-      "published": "Wed, 16 Dec 2026 13:27:54 GMT"
-    },
-    {
-      "category": "Gold",
-      "title": "Australia's Central Bank Gold Rule Cushions Unhedged Miners on Price Dips - Crux Investor",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOcVRqckQ3cjRsSk40emhRQldtYk4wN0dFTFQ4T3pHdWFSNHRFanFOcTNBWTVtdF85eFU4RTNjdnFHMFRVeHJQdllseXdESHlTeWhGN1dPSDNyVmVxc0k4VDNuamRjNmZHamRVS2lvZ0RCRWZ3YnA4TU5JVzZYX1VJS3R1c0N0djVyQ1VST2NSaFRBV3VEUHJUb1c2czM3cEVRRFNzd08xa1dWOU0?oc=5",
-      "published": "Tue, 15 Dec 2026 09:53:07 GMT"
+      "title": "RBA\u2019s shock gold sale raises risk of central banks following suit - AFR",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPX1UzUlRVQ09YR1hfNnZjeWs0SkU0WlQ5S29oUzgyc25ySUoyMjhwWGk0UnpFTEhiNG1RQk1MM0VKV0hSQTRNYzIwYzZ2N1pyVUpKRlA4NWcyQUxKbU1ybW9YRDEtci1VaDZELUIxSkdOaWJ3aEZnUW5DcTdieWFPMDdRTG9Lc0xsdWhuM1RieTFWMkdxZkQ0NFpnLVZraHJPYW5vYUNEcmJwakhZMGlHakxJRnhUWkR4bzktc19B?oc=5",
+      "published": "Mon, 21 Dec 2026 05:28:00 GMT"
     },
     {
       "category": "Gold",
@@ -1536,15 +1561,21 @@
     },
     {
       "category": "Gold",
-      "title": "What Australia\u2019s gold sale tells us about central bank demand - ING Think",
+      "title": "Gold will reach $4,500/oz, silver $54/oz by Q4 2027 as markets price in Fed easing \u2013 ING - Kitco",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQaWgzQnpNY2RTNmR5bjVQek9yX3ZjMTV1SmFUQjRSZ0pDQWowbGt2QXpaRGRqMmd4M1lkd0JSQVNMSGZFSkQwVW9HWkItTGd4SjFxYXI1LTNBYUhLNVprbFBRa2NnalpKekF3TnplQnJjS0t0TnlMblloaXl0cThBejBtSHRQalR3ZUg1NWpxY091dE5tNWlKT3NyMzlGX3Zzd3o5ZGlFM2RrbnhKZHZjcWVNczV3bXk2?oc=5",
+      "published": "Mon, 21 Dec 2026 21:51:55 GMT"
+    },
+    {
+      "category": "Gold",
+      "title": "What Australia\u2019s gold sale tells us about central bank demand - ING THINK Economic and financial analysis | ING THINK",
       "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOZnRIbXVDWmM3V3dLWDgtV2dlWkVQbl9qVktBYXc4bzhGSUdzbWdkUXB2Z3g4SW1VY1RzbFhxd0ZCbFFEVUZHTzktTF9sUHk1WUxtV1N4T1o5cmx2dU0zeWZ5Uy03M3hXSUJ3MlpWbU1lQTJ5MUVPNG5rbXg2QnVoTkhoSzVJT1AwQ211c0VHZG55VlVSb3E4?oc=5",
       "published": "Wed, 16 Dec 2026 16:15:31 GMT"
     },
     {
       "category": "Gold",
-      "title": "In rare move, Australia's central bank pares gold reserves as others buy - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNTlVMME5WRHlUaHlaSlBNQkZ4SUlnZHd5Y1RFTmZiRzYtRmdlNFVRZlpmaHFMTXMzcnh6RDBaS1dhRG5CbXh4ZThsSTFYTVVWc1VXaXlDR0sxb0ZHMFZ0dDBDQ1E3bHAwRDVuWldoOUpsSV92emJTeHNsYzd5ZmVPamxjR2RWN2dTblFDT0JsTDFSbkpiNGlhVk1tY1VWZE50M0VYOUJwVjhtRVZ2cl9zbGJCNHk2OGN6REJIc1YxSXg?oc=5",
-      "published": "Mon, 14 Dec 2026 23:27:00 GMT"
+      "title": "Gold prices in 2027 may swing 15% lower or rise 20%, says World Gold Council - The Financial Express",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNMTRISHYzQkJZbEdlQWx3ck4xU1V4NlgydzA0Z0VPSjg0dU1JUUJsdHoyOUhCLTlha2xSbS1UZ2FsQTNQbEFaZzA0QnRQTEk2MVdyTTcwZXhUSDBvQm0wcHV1b1ZMVi1ITUZWVlB4MzJ5Znh6ekhZRms5blZRd05HcWJEZmFlQ1VveDhXN3NBREdmRlVPVVpueWVzTUpEMk1RLWR1VTZPeDNSQmpLMkh2YU5aZklOZGNiODY1cW5WaFo3NlVjbnM1ZlpWSdIB0gFBVV95cUxOQ2xxVlBoejFCN2VJQ1NRaWpLeTZMQnRpemVPaVVBaFo3VzVPMUZGdDlHcTI2aUxQR05ReGZmemUyRG9nQWwtdWJ4WFJabFNPSGdWdklPMThhdEMwRHFmbWxLOXc1VTV0RWtHcE1YbXZpNmJNNDdpNGw0RG5leDlYZXBvQS1wT3BENlJmNllDd3B3UHFkWVJGNUtDQnZLNDJ6dVU4dUlCTzBPYnhCazdXSWgyZGFxOHRmM2JNNVd3NW1jeHRZZzdCN21HcWp4dGIyaXc?oc=5",
+      "published": "Tue, 22 Dec 2026 01:37:00 GMT"
     }
   ]
 }
