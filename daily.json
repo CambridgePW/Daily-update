@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-25T00:35:32.935179+00:00",
+  "generated_at_utc": "2026-12-28T00:09:52.128507+00:00",
   "regime": "MIXED / CAUTIOUS",
   "score": 0.4,
   "coverage": 5,
@@ -93,27 +93,27 @@
     },
     {
       "name": "Gold futures USD/oz",
-      "date": "2026-12-24",
-      "value": 3646.7,
-      "previous": 3618.60009765625,
+      "date": "2026-12-27",
+      "value": 3636.5,
+      "previous": 3646.699951171875,
       "status": "ok",
       "source": "https://query1.finance.yahoo.com/v8/finance/chart/GC%3DF?range=1y&interval=1d",
       "unit": "index/market price",
       "trends": {
         "3m": {
-          "value": -15.15,
+          "value": -12.76,
           "unit": "%",
-          "base_date": "2026-09-24"
+          "base_date": "2026-09-28"
         },
         "6m": {
-          "value": -9.9,
+          "value": -9.96,
           "unit": "%",
-          "base_date": "2026-06-25"
+          "base_date": "2026-06-29"
         },
         "12m": {
-          "value": -19.9,
+          "value": -16.28,
           "unit": "%",
-          "base_date": "2025-12-26"
+          "base_date": "2025-12-29"
         }
       },
       "volume_signal": null
@@ -147,54 +147,54 @@
     },
     {
       "name": "AUD/USD",
-      "date": "2026-12-25",
-      "value": 0.6522,
+      "date": "2026-12-28",
+      "value": 0.6514,
       "previous": 0.6503134369850159,
       "status": "ok",
       "source": "https://query1.finance.yahoo.com/v8/finance/chart/AUDUSD%3DX?range=1y&interval=1d",
       "unit": "index/market price",
       "trends": {
         "3m": {
-          "value": -6.93,
+          "value": -7.16,
           "unit": "%",
-          "base_date": "2026-09-24"
+          "base_date": "2026-09-28"
         },
         "6m": {
-          "value": -5.48,
+          "value": -5.35,
           "unit": "%",
-          "base_date": "2026-06-25"
+          "base_date": "2026-06-29"
         },
         "12m": {
-          "value": -2.73,
+          "value": -2.98,
           "unit": "%",
-          "base_date": "2025-12-26"
+          "base_date": "2025-12-29"
         }
       },
       "volume_signal": null
     },
     {
       "name": "US Dollar Index (DXY)",
-      "date": "2026-12-24",
-      "value": 106.064,
-      "previous": 106.37000274658203,
+      "date": "2026-12-27",
+      "value": 106.151,
+      "previous": 106.05999755859375,
       "status": "ok",
       "source": "https://query1.finance.yahoo.com/v8/finance/chart/DX-Y.NYB?range=1y&interval=1d",
       "unit": "index/market price",
       "trends": {
         "3m": {
-          "value": 4.71,
+          "value": 4.89,
           "unit": "%",
-          "base_date": "2026-09-24"
+          "base_date": "2026-09-28"
         },
         "6m": {
-          "value": 4.57,
+          "value": 4.99,
           "unit": "%",
-          "base_date": "2026-06-25"
+          "base_date": "2026-06-29"
         },
         "12m": {
-          "value": 8.21,
+          "value": 8.27,
           "unit": "%",
-          "base_date": "2025-12-26"
+          "base_date": "2025-12-29"
         }
       },
       "volume_signal": null
@@ -410,27 +410,27 @@
     },
     {
       "name": "Brent crude futures",
-      "date": "2026-12-24",
-      "value": 88.22,
-      "previous": 90.6500015258789,
+      "date": "2026-12-27",
+      "value": 87.45,
+      "previous": 90.80000305175781,
       "status": "ok",
       "source": "https://query1.finance.yahoo.com/v8/finance/chart/BZ%3DF?range=1y&interval=1d",
       "unit": "index/market price",
       "trends": {
         "3m": {
-          "value": -17.24,
+          "value": -16.94,
           "unit": "%",
-          "base_date": "2026-09-24"
+          "base_date": "2026-09-28"
         },
         "6m": {
-          "value": 17.22,
+          "value": 19.55,
           "unit": "%",
-          "base_date": "2026-06-25"
+          "base_date": "2026-06-29"
         },
         "12m": {
-          "value": 45.48,
+          "value": 41.19,
           "unit": "%",
-          "base_date": "2025-12-26"
+          "base_date": "2025-12-29"
         }
       },
       "volume_signal": null
@@ -461,7 +461,7 @@
         }
       },
       "volume_signal": {
-        "ratio_to_20d": 0.2,
+        "ratio_to_20d": 0.37,
         "direction": "up",
         "note": "Reported index volume; not consolidated exchange volume"
       }
@@ -492,7 +492,7 @@
         }
       },
       "volume_signal": {
-        "ratio_to_20d": 0.65,
+        "ratio_to_20d": 0.67,
         "direction": "up",
         "note": "Reported index volume; not consolidated exchange volume"
       }
@@ -517,9 +517,9 @@
           "base_date": "2026-06-25"
         },
         "12m": {
-          "value": 10.02,
+          "value": 8.97,
           "unit": "%",
-          "base_date": "2025-12-24"
+          "base_date": "2025-12-26"
         }
       },
       "volume_signal": null
@@ -1461,13 +1461,7 @@
       "category": "Central banks",
       "title": "Why interest rates are not as high as you think - AFR",
       "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPUVVqdnZkVzl1RGtWeEs2VXRKY1ktMFFMXzBWQV91elFRQ2pBNGY0NzlCZkctaUp6UkdnY09fcEdaVE1fa2NnUldJeXh1VXhGXzU2UTN2em5zVjZhaWpQSzJxWlJuWGNMSUNhVFB3eDJQQnNaeTFjM0JxLTlQQjZqZ2FxVTB6eWpib1dTaDZmU0JXMXNlQWdfQ2F2Zk5IUTA?oc=5",
-      "published": "Wed, 16 Dec 2026 18:00:00 GMT"
-    },
-    {
-      "category": "Central banks",
-      "title": "Australian Dollar holds 0.6500 as RBA warns on sticky inflation - FXStreet",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPOE1FM01PTTFoeVZTNU43MG5tRHFSSjNkTWZWbFFTenZaSWdkZEl2a2paNlFhdzNpUWxRZVBGd1pIbnJOMVRzbkhoOElhR0dzdXpiTm1HamVyakh4cnROamFvcWhPVkZwaGtFUHBMb1ptbGtBeXYtcXoweXVhYXpoR0lwaTEzYTBMQmdYVHczeTJJM19Jd0pISVktZ2ZxU0ZVWTlEbFVGM0JKWnRXcXB0UEF1QWlkWGZwOG9YazI0U29OTGhV?oc=5",
-      "published": "Tue, 22 Dec 2026 16:49:24 GMT"
+      "published": "Thu, 17 Dec 2026 08:00:00 GMT"
     },
     {
       "category": "Central banks",
@@ -1480,6 +1474,12 @@
       "title": "Weak Australian Data Pulls RBA and Fed Policy Paths Further Apart - www.stonex.com",
       "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPX3hRbVR3U2xjby1qOGJIQmt0RkdLNHc0WXZxQXJCdmh0eWdYZEFYU1YybFhuN3d6RVlDMHZnaWFZY09GWUUxLXpTUXA3NnhyMGFQZjZnRndqUF9FcjhHV2psVkJkR0R1ZjdIbG5aYU1pNVB4UGVsYnVvSERKb01wV3g4Z2JuZmRKWlhjakR2RFVkcUNMaFVTTzItcDRJT1U4QmwzbjNxWQ?oc=5",
       "published": "Thu, 10 Dec 2026 12:17:49 GMT"
+    },
+    {
+      "category": "Central banks",
+      "title": "Australian Dollar holds 0.6500 as RBA warns on sticky inflation - FXStreet",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPOE1FM01PTTFoeVZTNU43MG5tRHFSSjNkTWZWbFFTenZaSWdkZEl2a2paNlFhdzNpUWxRZVBGd1pIbnJOMVRzbkhoOElhR0dzdXpiTm1HamVyakh4cnROamFvcWhPVkZwaGtFUHBMb1ptbGtBeXYtcXoweXVhYXpoR0lwaTEzYTBMQmdYVHczeTJJM19Jd0pISVktZ2ZxU0ZVWTlEbFVGM0JKWnRXcXB0UEF1QWlkWGZwOG9YazI0U29OTGhV?oc=5",
+      "published": "Tue, 22 Dec 2026 16:49:24 GMT"
     },
     {
       "category": "Central banks",
@@ -1515,7 +1515,7 @@
       "category": "Credit",
       "title": "Gold loan boom raises risk as delinquencies climb and borrower stress surfaces - bfsi.economictimes.indiatimes.com",
       "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPdFB6dzAzU0NYTkNXTzYxQ1BQakhWRDlxVFVfVkE2enJTc3ozbFRCUmtKcEUyZkFPSlhWWTVHc3RPNWlPMHRIYVZvV09qLTFwUDAxRXV3VXFwSzBkUHQ3TGUyeExIR3g5LUw3STcxNmpPNjNhT0xwNmV6Y2czVXFrdGlJTHdPWVUyQWhXNGhOWk9SMVFkNmhmd1d3RmNwbjJ3R3FlZUd1Vm1SOXpKYm5zdkhMc0tZdFNGcTJGYllzRWRmcDNORmRPTFg1N0xsV2NsZ0lhSHlR0gHbAUFVX3lxTE9YZmlDX212ZHRFTFY4U0RlQWJQZTFXQjdIYzZJdHdrbUtnVml3emg5azdQV3VaZGhWWnRvQktQcHNlSmJ1Q19Zc3I5U1ZMLUNCQndKUVgyS0xlUWpEUGwyaXNRZWtuR183YmVIakdSaE81elItcVBYekZTQWhGVEFrZUtDU0FkU0x0V1hjRFFpZks2MDlHdHNBOWh6aDhNZ0lYR1BZQmdsN2ZyeTRrakpNbnNmMjlhdFpIUUpoWUhma2wtbVhaQ2VFai16RmV2aHFHMXozU2Utd0l5UQ?oc=5",
-      "published": "Sat, 24 Oct 2026 07:00:00 GMT"
+      "published": "Sun, 25 Oct 2026 07:00:00 GMT"
     },
     {
       "category": "Geopolitics",
@@ -1533,7 +1533,7 @@
       "category": "Geopolitics",
       "title": "US shot itself in the foot, says Zhou Xiaochuan, as China taps geopolitical turmoil to expand yuan\u2019s global role: Analysis - \u8054\u5408\u65e9\u62a5",
       "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOMEZsYmg3QW5tSjQ4eXF4VFJZbWdOS0t5Vnc1bzRseEVndDdycWxaQUw1SXQ4cXpmOVZPWWxFcU1VX1hXNzJNeWR0b1d2YWNyWnh3VUo4c0RMM2EzUWQ2ai1rblI4bkxtZ2JqVVFHaXdIN2dOOXJaREQ0ZE1zMk9MUXNqVFVNNWp6c0RIRjRfTFJzTHpLeGJOQmpJZTRsbVNLbFE4MHJYTTN4MEpiTldyYWRaVGpSUmFPVExFZWRhdTlBX0sxQWRNWTFGdGxOaElsVTk4R3hn?oc=5",
-      "published": "Fri, 18 Dec 2026 13:53:15 GMT"
+      "published": "Fri, 18 Dec 2026 08:00:00 GMT"
     },
     {
       "category": "Geopolitics",
@@ -1549,33 +1549,33 @@
     },
     {
       "category": "Gold",
-      "title": "RBA\u2019s shock gold sale raises risk of central banks following suit - AFR",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPX1UzUlRVQ09YR1hfNnZjeWs0SkU0WlQ5S29oUzgyc25ySUoyMjhwWGk0UnpFTEhiNG1RQk1MM0VKV0hSQTRNYzIwYzZ2N1pyVUpKRlA4NWcyQUxKbU1ybW9YRDEtci1VaDZELUIxSkdOaWJ3aEZnUW5DcTdieWFPMDdRTG9Lc0xsdWhuM1RieTFWMkdxZkQ0NFpnLVZraHJPYW5vYUNEcmJwakhZMGlHakxJRnhUWkR4bzktc19B?oc=5",
-      "published": "Mon, 21 Dec 2026 05:28:00 GMT"
+      "title": "Gold Price Outlook 2027: Interest Rates Hold the Key to Recovery - Industry Odisha",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPc2hyb2h4MzVJREpiX0pwWUJwMzNoZmsySGJYREVSU0pCTkVJNENuczFXTUtJdndfdDREcllORDk2WVRiRUVhQ1dXSVhmbGxncVRpaTE2WEpsM2Z0czdmUng0amhwS19SVGFUUmx4TWdQM3VoeFNSX240VG1SVGpuMjBpZkRWaHFWQ0NYWUVFR01sa0NubUdCMmdYTU0xa0MzYnl0OEtn?oc=5",
+      "published": "Mon, 28 Dec 2026 00:00:05 GMT"
     },
     {
       "category": "Gold",
-      "title": "Central Bank Buying Keeps Gold 89% Above Producer Costs After a Selloff - Crux Investor",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNTkg3bXRVWnduR0wyVldodWxLUHlyOHc3Rm9BMnlMNXMyMy03am9HaDNVUXkzaFlsNTFYX1RhaTF5WTJxSGN0aGdsSUlYZEwya01NVFlIU3hNN0ZPRWlmelBRNXJPcGRpQ0tUNTRYX1FhZWVPcFlZN3RVdzFtRF83V1k3TFVCeTlkLTJZSUVKWnA4OXpsZjRxYnROdVh3WVhGM0gzQ3dWdEs?oc=5",
-      "published": "Tue, 22 Dec 2026 08:00:00 GMT"
-    },
-    {
-      "category": "Gold",
-      "title": "Goldman Sachs Gold Outlook 2027: It's 2022 All Over Again - The Dark Side Of The Boom",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNbHItdGJVXzl3RmlJNmZtY0M1ck5CWGdHWFRFakRDQUFkZVhfdXlxNkl4REg3Ql9UMm5yeThnRlFLS1RLSE4ybnBRMHJ3MVhJQU5CdmRQQlluYldJMEQ3VlFvY01xSi1XdE5aNHZiUmhSYzBmcUpfVjlpTnBfdmZzQ3puY09Idw?oc=5",
-      "published": "Thu, 24 Dec 2026 21:31:00 GMT"
+      "title": "Gold Outlook 2027: Navigating the bends - World Gold Council",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5Pay1CTDItcVd3djlUWVFVclVYNUVRSkhNeko1QXdvVW8wYkdWd3BGUG1lVjFLcXFQQ0tEdVJGTDluMWpCQlRYRThpamlqdFBYazZUaXhuX2xLSS02MWtiN0h5eElsUQ?oc=5",
+      "published": "Thu, 10 Dec 2026 08:00:00 GMT"
     },
     {
       "category": "Gold",
       "title": "What to Expect from Gold in 2027 - Morningstar",
       "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1Zb00xZG5fUTNOQjFfRmRQTllJWkI4Y1IyanIwbTBwN05FRmhDLVc2TGJ1UlJtZl9ScFhVT2FadTg4bFlfS0g4QnJvcW4wb3JTNk1SX0FwSXAxV2hiYVFtQnBGaHh6cEM3cVpmQlhTelowZVhL?oc=5",
-      "published": "Wed, 23 Dec 2026 08:08:43 GMT"
+      "published": "Wed, 23 Dec 2026 08:09:02 GMT"
     },
     {
       "category": "Gold",
       "title": "Central Banks Split on Gold as Price Swings - Yicai Global",
       "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPWUdrMF96TGtJWi13SW1Kb09SSEh5b1VHVlFTUG1naDVTT1dxeDZGakphV2pKTEpwaFU2bmJTUjE0aDBoWlNOOWM1eGRZSTQ3dGViTldnaEY4UkpxS1dSN3E2U3h4TGFiN1c5U0s1cDhXbjByT3BMQ01YSmhfdXNSeHVn?oc=5",
       "published": "Wed, 16 Dec 2026 13:27:54 GMT"
+    },
+    {
+      "category": "Gold",
+      "title": "Why has Australia sold half of its gold reserves? - Al Jazeera",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPc1RoYVFYaVkxYV9fSmZhaWxDcmtSOHA3ckhFRnlkX2x5WEt6S3pHVjVsYVdqN053TkpMbXowdVFoUzVsaFYzR3lkQ29Bd3MxUkdfRVVZNjBFRS1UQ2VFUGxBc0Nia1NBazlUZWZpazRvT2hVNWtCRmVnWUdFcDR3Y2gxVEY1VVVycHdwY3hHUGRSRU010gGaAUFVX3lxTFBzc08wbDdkY3VKTEtFVUpzQV9pMy1qOFZCQjcyTmFDcHo3NkJrNEo5aGhuV2hIbjJucDJZWVA5UmdRYjRkWTNHekJOb1RSZFh3dWpTWWtITXlBT0ZlenRrUVc2aWdJN3o3M182YmhXeDMwX21WamR4NWFFUVZ5cVBzaTZXczl1X01PaVJqeFYwYm94M21PbjlwcHc?oc=5",
+      "published": "Wed, 16 Dec 2026 08:00:00 GMT"
     }
   ]
 }
